@@ -1,0 +1,175 @@
+[
+ {
+  "id": "l01",
+  "text": "Modern art is nonsense.",
+  "sub": "Modern art is nonsense.",
+  "voice": "bf_emma",
+  "lang": "en-gb",
+  "speed": 1.15
+ },
+ {
+  "id": "l02",
+  "text": "And frankly, it's time somebody said it.",
+  "sub": "And frankly, it's time somebody said it.",
+  "voice": "bf_emma",
+  "lang": "en-gb",
+  "speed": 1.15
+ },
+ {
+  "id": "l03",
+  "text": "Walk into the Sistine Chapel. Look up.",
+  "sub": "Walk into the Sistine Chapel. Look up.",
+  "voice": "bf_emma",
+  "lang": "en-gb",
+  "speed": 1.15
+ },
+ {
+  "id": "l04",
+  "text": "You're staring at an almost incomprehensible amount of human skill, craftsmanship and thousands of hours of work.",
+  "sub": "You're staring at an almost incomprehensible amount of human skill, craftsmanship and thousands of hours of work.",
+  "voice": "bf_emma",
+  "lang": "en-gb",
+  "speed": 1.15
+ },
+ {
+  "id": "l05",
+  "text": "Now look at a Rothko. Or a Pollock.",
+  "sub": "Now look at a Rothko. Or a Pollock.",
+  "voice": "bf_emma",
+  "lang": "en-gb",
+  "speed": 1.15,
+  "asr": "Now look at a Rothko or a Pollock"
+ },
+ {
+  "id": "l06",
+  "text": "We're supposed to believe we're looking at the pinnacle of human artistic achievement?",
+  "sub": "We're supposed to believe we're looking at the pinnacle of human artistic achievement?",
+  "voice": "bf_emma",
+  "lang": "en-gb",
+  "speed": 1.15,
+  "asr": "We are supposed to believe we are looking at the pinnacle of human artistic achievement"
+ },
+ {
+  "id": "l07",
+  "text": "Meanwhile, the art market is worth billions.",
+  "sub": "Meanwhile, the art market is worth billions.",
+  "voice": "bf_emma",
+  "lang": "en-gb",
+  "speed": 1.15
+ },
+ {
+  "id": "l08",
+  "text": "Paintings sell for tens... sometimes hundreds of millions.",
+  "sub": "Paintings sell for tens, sometimes hundreds of millions.",
+  "voice": "bf_emma",
+  "lang": "en-gb",
+  "speed": 1.05
+ },
+ {
+  "id": "l09",
+  "text": "Wealthy collectors stash them in tax-free freeports, where art becomes a financial instrument rather than something anyone actually gets to enjoy.",
+  "sub": "Wealthy collectors stash them in tax-free freeports, where art becomes a financial instrument rather than something anyone actually gets to enjoy.",
+  "voice": "bf_emma",
+  "lang": "en-gb",
+  "speed": 1.15
+ },
+ {
+  "id": "l10",
+  "text": "Emerging artists struggle to get noticed, while an exclusive club of established names gets showered with money and institutional support.",
+  "sub": "Emerging artists struggle to get noticed, while an exclusive club of established names gets showered with money and institutional support.",
+  "voice": "bf_emma",
+  "lang": "en-gb",
+  "speed": 1.15
+ },
+ {
+  "id": "l11",
+  "text": "We've taken something that was once about beauty, skill and human achievement and turned it into an exclusive financial playground.",
+  "sub": "We've taken something that was once about beauty, skill and human achievement and turned it into an exclusive financial playground.",
+  "voice": "bf_emma",
+  "lang": "en-gb",
+  "speed": 1.15
+ },
+ {
+  "id": "l12",
+  "text": "So we thought we'd have a little fun with that.",
+  "sub": "So we thought we'd have a little fun with that.",
+  "voice": "bf_emma",
+  "lang": "en-gb",
+  "speed": 1.15
+ },
+ {
+  "id": "l13",
+  "text": "Mark Rothko died in nineteen seventy.",
+  "sub": "Mark Rothko died in 1970.",
+  "voice": "bf_emma",
+  "lang": "en-gb",
+  "speed": 1.15,
+  "asr": "Mark Rothko died in 1970"
+ },
+ {
+  "id": "l14",
+  "text": "His work is in the public domain in Canada.",
+  "sub": "His work is in the public domain in Canada.",
+  "voice": "bf_emma",
+  "lang": "en-gb",
+  "speed": 1.15
+ },
+ {
+  "id": "l15",
+  "text": "So we're putting his art on dog poop bags.",
+  "sub": "So we're putting his art on dog poop bags.",
+  "voice": "bf_emma",
+  "lang": "en-gb",
+  "speed": 1.15
+ },
+ {
+  "id": "l16",
+  "text": "Not just any dog poop bags. They come in a proper little paint tin, complete with a paint can opener.",
+  "sub": "Not just any dog poop bags. They come in a proper little paint tin, complete with a paint can opener.",
+  "voice": "bf_emma",
+  "lang": "en-gb",
+  "speed": 1.15
+ },
+ {
+  "id": "l17",
+  "text": "Ten rolls, a hundred and fifty bags, and when you're out, you keep the tin and buy refills.",
+  "sub": "Ten rolls, 150 bags, and when you're out, you keep the tin and buy refills.",
+  "voice": "bf_emma",
+  "lang": "en-gb",
+  "speed": 1.15,
+  "asr": "10 rolls, 150 bags and when you're out, you keep the tin and buy refills"
+ },
+ {
+  "id": "l18",
+  "text": "The art world made Rothko expensive.",
+  "sub": "The art world made Rothko expensive.",
+  "voice": "bf_emma",
+  "lang": "en-gb",
+  "speed": 1.0
+ },
+ {
+  "id": "l19",
+  "text": "We made him useful.",
+  "sub": "We made him useful.",
+  "voice": "bf_emma",
+  "lang": "en-gb",
+  "speed": 1.0
+ },
+ {
+  "id": "l20",
+  "text": "Bark Rothko.",
+  "sub": "Bark Rothko.",
+  "voice": "bf_emma",
+  "lang": "en-gb",
+  "speed": 1.0,
+  "asr": "Bark Rothko"
+ },
+ {
+  "id": "l21",
+  "text": "Modern Art's Second Movement.",
+  "sub": "Modern Art's Second Movement.",
+  "voice": "bf_emma",
+  "lang": "en-gb",
+  "speed": 1.0
+ }
+]

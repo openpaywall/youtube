@@ -1,0 +1,9 @@
+Bark Rothko — Modern Art's Second Movement (Instagram Reel)
+
+Picture: drawn in code; print engine adapted from Lemo-Opuscar's Pop Art style (styles/pop-art/demo/engine/pop.js, MIT licence, see $LIB/LICENSE), re-inked in the Bark Rothko palette.
+Artworks shown are representations made for this film: a Rothko-style colour field, a Pollock-style splatter, a pop-art take on the Sistine ceiling and a generic urinal. No existing artwork is reproduced.
+Product: drawn to the brief's specification (one-quart paint tin, paint can opener, 10 rolls / 150 bags, matching artwork); replace with the real Bark Rothko artwork and logo when supplied.
+Voice: Kokoro v1.0 (Apache-2.0) via kokoro-onnx, voice bf_emma; checked with faster-whisper (MIT).
+Music samples (CC0): VS Chamber Orchestra: Community Edition and Versilian Community Sample Library (Versilian Studios).
+Foley: synthesised with Lemo-Opuscar core/audio/sfx.py (MIT).
+Fonts: Anton and Archivo Black (SIL Open Font Licence 1.1), fonts/OFL-*.txt.
