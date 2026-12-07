@@ -6,7 +6,7 @@ const cv = document.getElementById('c'); cv.width = W; cv.height = H; const g = 
 const C = { night: '#1D2052', r1: '#252A63', r2: '#30367C', blue: '#4D7CFE', blueD: '#3A5FD9', mint: '#3FD8AE', mintD: '#22B38C', coral: '#FF6B5E', coralD: '#E14B45', sun: '#FFC84A', sunD: '#F2A12F', cream: '#FFF4E2', creamD: '#F0DCC0', mist: '#9298D4', ink: '#141838' };
 const F = "'Jost', sans-serif";
 await document.fonts.load(`700 100px Jost`); await document.fonts.load(`600 30px Jost`); await document.fonts.load(`500 30px Jost`);
-const DUR = 226.5; window.DUR = DUR;
+let DUR = 0;
 const TX = [];
 
 // ---------------- camera: screen = (p − C)·z + S0, zoom interpolated in log space ----------------
@@ -135,38 +135,65 @@ function constellation(t, o = {}) {
 // ---------------- word times (absolute seconds) ----------------
 const S = await (await fetch('act1_starts.json')).json(); const WD = await (await fetch('voice/words.json')).json();
 const wt = (id, i) => S[id] + Math.max(0, WD[id][i][1]);
+const DUR_L = await (await fetch('voice/dur.json')).json();
+const TT = S.a30 + DUR_L.a30 + .5;   // title lands after the last line
+DUR = TT + 6.0; window.DUR = DUR;
 
 // ---------------- shots ----------------
 const SH = []; const shot = (t0, t1, fn) => SH.push({ t0, t1, fn });
 
-// 1 · one student → a constellation; counter to 4,250,000
-shot(0, 12.2, t => {
+// 0 · COLD OPEN (the user's own lines, repeated later in place): 4,250,000 claimed → ≈ 300,000; the rows existed, the customers did not
+shot(0, S.a01, t => {
   bg(); stars();
-  const k = eio(seg(t, 1.3, 11.3)), z = lz(9, .32, k);
+  if (t < S.c02 - .05) {
+    cam(-430, 40, lz(.42, .36, seg(t, 0, S.c02)));
+    const gone = eio(seg(t, wt('c01', 11), wt('c01', 16) + .4));
+    constellation(t, { gone, realC: gone > .02 ? C.mint : null });
+    scr();
+    T('USERS, AS CLAIMED TO JPMORGAN CHASE', 96, 170, { size: 20, w: 600, ls: 3, c: C.mist, id: 'cot', pass: true });
+    const n = lerp(4250000, 300000, gone);
+    T(fmt(n), 96, 300, { size: 150, w: 700, c: gone > .98 ? C.mint : C.cream, id: 'co-n', pass: true });
+    T(gone > .5 ? 'IN REALITY' : 'A $175 MILLION ACQUISITION', 96, 370, { size: 26, w: 600, ls: 2, c: gone > .5 ? C.mint : C.sun, id: 'co-sub', pass: true });
+  } else {
+    const hollow = t > S.c03;
+    const push = eio(seg(t, S.c03 - .2, S.a01 - .2));
+    cam(lerp(960, 560, push), lerp(560, 606, push), lz(1, 3.2, push));
+    rrect(360, 160, 1200, 780, 24, C.r1);
+    for (let r = 0; r < 28; r++) { const y = 240 + r * 24; g.fillStyle = C.sun; g.globalAlpha = .55 + .45 * hash(r); g.fillRect(400, y, 1120, 16); g.globalAlpha = 1; student(430, y + 14, 6, { hollow }); }
+    scr();
+    label(96, 200, 'THE ROWS', 'Existed', t, S.c02, { w: 400, c: C.sun });
+    if (hollow) label(96, 330, 'THE CUSTOMERS', 'Did not', t, S.c03, { w: 400, c: C.coral });
+  }
+});
+
+// 1 · one student → a constellation; counter to 4,250,000
+shot(S.a01, S.a03, t => {
+  bg(); stars();
+  const k = eio(seg(t, S.a01 + .1, S.a03 - .9)), z = lz(9, .32, k);
   cam(0, 0, z);
-  const shown = Math.max(1, Math.round(NC * Math.pow(seg(t, 1.6, 10.9), 1.6)));
-  if (t > .35) { if (z > 3) halo(0, -10, 9 * 1.4); constellation(t, { shown }); }
+  const shown = Math.max(1, Math.round(NC * Math.pow(seg(t, S.a01, S.a03 - 1.2), 1.6)));
+  if (true) { if (z > 3) halo(0, -10, 9 * 1.4); constellation(t, { shown }); }
   scr();
-  label(96, 150, 'SEPTEMBER 2021', 'America\'s largest bank buys a start-up', t, 1.5, { w: 720 });
-  if (t > 4.9) { g.fillStyle = C.night; g.globalAlpha = .9 * eo(seg(t, 4.9, 5.2)); g.beginPath(); g.roundRect(76, 190, 820, 140, 14); g.fill(); g.globalAlpha = 1; }
-  rise('$175,000,000', 96, 300, t, 4.9, { size: 120, c: C.sun, id: 'n175' });
+  label(96, 150, 'SEPTEMBER 2021', 'America\'s largest bank buys a start-up', t, S.a01 + .2, { w: 720 });
+  if (t > wt('a01', 7)) { g.fillStyle = C.night; g.globalAlpha = .9 * eo(seg(t, wt('a01', 7), wt('a01', 7) + .3)); g.beginPath(); g.roundRect(76, 190, 820, 140, 14); g.fill(); g.globalAlpha = 1; }
+  rise('$175,000,000', 96, 300, t, wt('a01', 7), { size: 120, c: C.sun, id: 'n175' });
   // instrument: claimed users counter, bottom right
-  const n = 4250000 * eo(seg(t, 2.0, 10.9));
+  const n = 4250000 * eo(seg(t, S.a01, S.a03 - 1.2));
   g.fillStyle = C.night; g.globalAlpha = .9; g.beginPath(); g.roundRect(1380, 890, 480, 140, 14); g.fill(); g.globalAlpha = 1;
   T('USERS, AS CLAIMED', 1824, 930, { size: 18, w: 600, ls: 3, c: C.mist, align: 'right', id: 'ctrtag', pass: true });
   T(fmt(Math.max(1, n)), 1824, 1000, { size: 64, w: 700, c: C.cream, align: 'right', id: 'ctr', pass: true });
 });
 
 // 2 · Frank, its founder, the credential
-shot(12.2, 25.35, t => {
+shot(S.a03, S.a05, t => {
   bg(); stars();
-  const dive = eio(seg(t, 12.2, 13.2)), z = lz(.32, 3.2, dive);
+  const dive = eio(seg(t, S.a03, S.a03 + 1)), z = lz(.32, 3.2, dive);
   cam(lerp(0, 0, dive), 0, z);
   if (dive < 1) { constellation(t, {}); }
   scr();
-  if (t > 12.9) {
+  if (t > S.a03 + .5) {
     // the Frank card (no logo; set in the film's type)
-    const a = clamp(spring((t - 12.9) / .5, 9, .45), 0, 1.1);
+    const a = clamp(spring((t - S.a03 - .5) / .5, 9, .45), 0, 1.1);
     g.save(); g.translate(560, 520); g.scale(a, a);
     halo(0, 0, 150); rrect(-210, -150, 420, 300, 40, C.blue, C.blueD);
     T('frank', 0, 30, { size: 110, w: 700, c: C.cream, align: 'center', id: 'frank' });
@@ -199,17 +226,17 @@ function product(kind, x, y, s) {
   if (kind === 'INVESTMENTS') { rrect(x - 1 * s, y - .8 * s, 2 * s, 1.6 * s, .16 * s, C.cream, C.creamD); g.strokeStyle = C.mintD; g.lineWidth = .14 * s; g.lineCap = 'round'; g.beginPath(); g.moveTo(x - .7 * s, y + .4 * s); g.lineTo(x - .2 * s, y - .05 * s); g.lineTo(x + .15 * s, y + .15 * s); g.lineTo(x + .7 * s, y - .5 * s); g.stroke(); }
   if (kind === 'RETIREMENT') { circle(x, y - .2 * s, .7 * s, C.sun, C.sunD); rrect(x - 1 * s, y + .45 * s, 2 * s, .3 * s, .1 * s, C.coral, C.coralD); }
 }
-shot(25.35, 45.85, t => {
+shot(S.a05, S.a08, t => {
   bg(); stars();
-  const tr = eio(seg(t, 28.5, 44.6)), cx = lerp(360, 1560, tr);
+  const tr = eio(seg(t, S.a06 - .2, S.a08 - 1.2)), cx = lerp(360, 1560, tr);
   cam(cx, 560, 1);
   bank(-120, 760, 150); T('JPMORGAN CHASE', -120, 820, { size: 30, w: 700, c: C.cream, align: 'center', ls: 2, id: 'jpm' });
   // the 40-year line
   g.strokeStyle = C.r2; g.lineWidth = 6; g.lineCap = 'round'; g.beginPath(); g.moveTo(300, 760); g.lineTo(2400, 760); g.stroke();
   for (let yv = 0; yv <= 40; yv += 10) { const x = 300 + yv / 40 * 2100; g.fillStyle = C.mist; g.beginPath(); g.arc(x, 760, 7, 0, 7); g.fill(); T(yv === 0 ? 'TODAY' : yv + ' YRS', x, 810, { size: 18, w: 600, ls: 2, c: C.mist, align: 'center', id: 'y' + yv, pass: true }); }
   // the customer walks the line, growing from student to professional
-  const wx = lerp(300, 2380, eio(seg(t, 28.7, 44.6))), grow = lerp(28, 46, seg(t, 28.7, 31.5));
-  student(wx, 760 - grow * 1.2, grow, { c: t < 30.5 ? C.blue : C.mint, cd: t < 30.5 ? C.blueD : C.mintD, cap: t < 30.5 });
+  const wx = lerp(300, 2380, eio(seg(t, S.a06, S.a08 - 1.2))), grow = lerp(28, 46, seg(t, S.a06, S.a06 + 2.8));
+  student(wx, 760 - grow * 1.2, grow, { c: t < wt('a06', 4) ? C.blue : C.mint, cd: t < wt('a06', 4) ? C.blueD : C.mintD, cap: t < wt('a06', 4) });
   LIFE.forEach(([w, id, i, kind], n) => { const tt = wt(id, i), x = 700 + n * 430; if (t < tt) return; const a = clamp(spring((t - tt) / .45, 9, .45), 0, 1.15);
     g.save(); g.translate(x, 470); g.scale(a, a); halo(0, 0, 60); product(kind, 0, 0, 70); g.restore(); T(kind, x, 600, { size: 20, w: 600, ls: 3, c: C.mist, align: 'center', id: 'p' + kind, pass: true }); dots(x, 640, x, 740, t, tt + .1, { n: 6, r: 5 }); });
   // customer value rising with time
@@ -218,16 +245,16 @@ shot(25.35, 45.85, t => {
 });
 
 // 4 · the slight discrepancy: about four million of them
-shot(45.85, 52.35, t => {
-  bg(); stars(); cam(0, 0, lz(.5, .34, seg(t, 45.85, 52.35)));
+shot(S.a08, S.a10, t => {
+  bg(); stars(); cam(0, 0, lz(.5, .34, seg(t, S.a08, S.a10)));
   constellation(t, {});
   ring(0, 0, 1350, t, wt('a09', 1), { lw: 6 });
   scr(); bigNum('≈ 4,000,000', 1824, 210, t, wt('a09', 1), { size: 110, c: C.coral, align: 'right' });
 });
 
 // 5 · hero 1: 4,250,000 claimed vs ≈ 300,000
-shot(52.35, 73.45, t => {
-  bg(); stars(); cam(0, 40, lz(.36, .4, seg(t, 52.35, 73.45)));
+shot(S.a10, S.a13, t => {
+  bg(); stars(); cam(0, 40, lz(.36, .4, seg(t, S.a10, S.a13)));
   const gone = eio(seg(t, wt('a11', 10), wt('a11', 15) + .3));
   constellation(t, { gone, realC: gone > .02 ? C.mint : null });
   scr();
@@ -237,12 +264,12 @@ shot(52.35, 73.45, t => {
   if (t > wt('a11', 10)) label(96, 330, 'IN REALITY', 'Approximately 300,000', t, wt('a11', 15), { w: 560, c: C.mint });
   if (t > wt('a12', 5)) bigNum('93%', 1824, 260, t, wt('a12', 5) - .1, { size: 220, c: C.coral, align: 'right' });
   if (t > wt('a12', 5) + .3) T('OF THE CLAIMED USERS DID NOT EXIST', 1824, 330, { size: 20, w: 600, ls: 3, c: C.mist, align: 'right', id: '93cap' });
-  lower('U.S. Attorney\'s Office, SDNY · sentencing announcement, Sept. 29, 2025', t, 61.4, 73.2);
+  lower('U.S. Attorney\'s Office, SDNY · sentencing announcement, Sept. 29, 2025', t, S.a11, S.a13 - .2);
 });
 
 // 6 · the engineer declines; someone else is hired
-shot(73.45, 87.75, t => {
-  bg(); stars(); cam(960, 560, lz(1.0, 1.08, seg(t, 73.45, 87.75)));
+shot(S.a13, S.a15, t => {
+  bg(); stars(); cam(960, 560, lz(1.0, 1.08, seg(t, S.a13, S.a15)));
   person(560, 600, 120, { long: true, c: C.coral, cd: C.coralD }); T('Charlie Javice', 560, 860, { size: 28, w: 600, c: C.cream, align: 'center', id: 'cj6' });
   // engineer at a desk
   const shake = t > wt('a13', 21) ? Math.sin((t - wt('a13', 21)) * 18) * .12 * Math.exp(-(t - wt('a13', 21)) * 2.5) : 0;
@@ -254,11 +281,11 @@ shot(73.45, 87.75, t => {
   if (t > wt('a13', 21)) { const a = clamp(spring((t - wt('a13', 21)) / .4, 9, .4), 0, 1.15); g.save(); g.translate(1180, 400); g.scale(a, a); rrect(-130, -38, 260, 76, 38, C.coral, C.coralD); T('DECLINED', 0, 13, { size: 32, w: 700, c: C.cream, align: 'center', ls: 3, id: 'declined' }); g.restore(); }
   // someone else is hired
   if (t > wt('a14', 2) - .2) { const x = lerp(2200, 1600, eo(seg(t, wt('a14', 2) - .2, wt('a14', 2) + .5))); person(x, 600, 110, { c: C.sun, cd: C.sunD }); T('Outside data scientist', x, 860, { size: 28, w: 600, c: C.cream, align: 'center', id: 'ds' }); }
-  lower('U.S. Attorney\'s Office, SDNY', t, 74.4, 87.5);
+  lower('U.S. Attorney\'s Office, SDNY', t, S.a13 + .8, S.a15 - .2);
 });
 
 // 7 · the synthetic database: the rows existed; the customers did not
-shot(87.75, 104.25, t => {
+shot(S.a15, S.a18, t => {
   bg(); stars();
   const push = eio(seg(t, wt('a17', 0) - .4, wt('a17', 1) + .3)), z = lz(1, 4.2, push);
   cam(lerp(960, 560, push), lerp(560, 606, push), z);
@@ -276,8 +303,8 @@ shot(87.75, 104.25, t => {
 });
 
 // 8 · a purchased list of 4.5 million students for $105,000
-shot(104.25, 115.3, t => {
-  bg(); stars(); cam(960, 560, lz(1, 1.06, seg(t, 104.25, 115.3)));
+shot(S.a18, S.a19, t => {
+  bg(); stars(); cam(960, 560, lz(1, 1.06, seg(t, S.a18, S.a19)));
   const a = clamp(spring((t - wt('a18', 4)) / .5, 8, .4), 0, 1.1), y = lerp(-300, 560, a);
   if (t > wt('a18', 4) - .05) { halo(960, y, 160); rrect(760, y - 170, 400, 340, 26, C.blue, C.blueD); for (let i = 0; i < 6; i++) { g.fillStyle = C.blueD; g.fillRect(800, y - 120 + i * 44, 320, 18); }
     T('STUDENT LIST', 960, y + 150, { size: 20, w: 600, ls: 3, c: C.cream, align: 'center', id: 'slist', pass: true }); }
@@ -286,14 +313,14 @@ shot(104.25, 115.3, t => {
   if (t > wt('a18', 20)) { const k = clamp(spring((t - wt('a18', 20)) / .5, 9, .45), 0, 1.1); g.save(); g.translate(1380, 380); g.rotate(-.12); g.scale(k, k);
     g.fillStyle = C.sun; g.beginPath(); g.moveTo(-200, -70); g.lineTo(160, -70); g.lineTo(220, 0); g.lineTo(160, 70); g.lineTo(-200, 70); g.closePath(); g.fill();
     g.fillStyle = C.ink; g.beginPath(); g.arc(150, 0, 12, 0, 7); g.fill(); T('$105,000', -30, 24, { size: 70, w: 700, c: C.ink, align: 'center', id: 'p105' }); g.restore(); }
-  lower('U.S. Attorney\'s Office, SDNY', t, 105, 115.1);
+  lower('U.S. Attorney\'s Office, SDNY', t, S.a18 + .6, S.a19 - .2);
 });
 
 // 9 · hero 2: true-scale areas — the purchased list vs the whole company
 const A175 = 1000, A105 = A175 * Math.sqrt(105000 / 175000000);   // side lengths in world units (area to scale)
-shot(115.3, 127.8, t => {
+shot(S.a19, S.a20, t => {
   bg(); stars();
-  const k = eio(seg(t, 115.8, 121.3)), z = lz(20, .78, k);
+  const k = eio(seg(t, S.a19 + .3, wt('a19', 10) + .6)), z = lz(20, .78, k);
   const bx = 0, by = 0;   // big square centred at origin; small square to its right
   const sx = 640, sy = 380;
   cam(lerp(sx + A105 / 2, 150, k), lerp(sy - A105 / 2, -20, k), z);
@@ -302,14 +329,14 @@ shot(115.3, 127.8, t => {
   if (z < 4) { g.strokeStyle = C.sun; g.lineWidth = 3 / z; g.beginPath(); g.arc(sx + A105 / 2, sy - A105 / 2, 34 / z, 0, 7); g.stroke(); }
   scr();
   const [qx, qy] = toS(sx + A105, sy - A105);
-  label(Math.min(qx + 30, 1500), Math.max(qy - 10, 200), 'PURCHASED STUDENT LIST', '$105,000', t, 116.0, { w: 420, c: C.sun });
-  if (k > .6) { const [bx2, by2] = toS(-A175 / 2, -A175 / 2); label(bx2 + 30, by2 + 80, 'THE WHOLE COMPANY', '$175,000,000', t, 120.2, { w: 500, c: C.cream }); }
+  label(Math.min(qx + 30, 1500), Math.max(qy - 10, 200), 'PURCHASED STUDENT LIST', '$105,000', t, S.a19 + .4, { w: 420, c: C.sun });
+  if (k > .6) { const [bx2, by2] = toS(-A175 / 2, -A175 / 2); label(bx2 + 30, by2 + 80, 'THE WHOLE COMPANY', '$175,000,000', t, wt('a19', 10), { w: 500, c: C.cream }); }
   if (t > wt('a19', 22)) bigNum('$174.9M', 1824, 980, t, wt('a19', 22), { size: 120, c: C.sun, align: 'right' });
   if (t > wt('a19', 22)) T('THE DIFFERENCE · AREAS TO SCALE', 1824, 860, { size: 18, w: 600, ls: 3, c: C.mist, align: 'right', id: 'diffcap' });
 });
 
 // 10 · the email test: about a quarter delivered; about 1% of those opened
-shot(127.8, 144.8, t => {
+shot(S.a20, S.a21, t => {
   bg(); stars(); cam(960, 560, 1);
   bank(260, 700, 80); T('THE BANK', 260, 750, { size: 18, w: 600, ls: 3, c: C.mist, align: 'center', id: 'tb', pass: true });
   const send = seg(t, wt('a20', 9), wt('a20', 13) + 1.2), q = wt('a20', 27), o1 = wt('a20', 33);
@@ -326,19 +353,19 @@ shot(127.8, 144.8, t => {
   scr();
   if (t > q) label(96, 200, 'DELIVERED', 'About a quarter of the emails', t, q, { w: 620, c: C.mint });
   if (t > o1) label(96, 340, 'OF THOSE, OPENED', 'Approximately 1%', t, o1, { w: 620, c: C.sun });
-  lower('JPMorgan Chase lawsuit against Javice and Amar (2022), as reported', t, wt('a20', 22), 144.6);
+  lower('JPMorgan Chase lawsuit against Javice and Amar (2022), as reported', t, wt('a20', 22), S.a21 - .2);
 });
 
 // 11 · four million relationships; hardly anyone listening
-shot(144.8, 151.95, t => {
-  bg(); stars(); cam(0, 0, lz(.34, .3, seg(t, 144.8, 151.95)));
+shot(S.a21, S.a22, t => {
+  bg(); stars(); cam(0, 0, lz(.34, .3, seg(t, S.a21, S.a22)));
   constellation(t, { hollow: 1 });
   const b = .5 + .5 * Math.sin(t * 5); g.fillStyle = C.sun; g.globalAlpha = b; g.beginPath(); g.arc(CONS[5].x, CONS[5].y, 10 / CAM.z, 0, 7); g.fill(); g.globalAlpha = 1;
   scr(); label(96, 200, 'CUSTOMER RELATIONSHIPS', '4,000,000, apparently', t, wt('a21', 0), { w: 620 });
 });
 
 // 12 · convicted, sentenced: 85 months
-shot(151.95, 160.0, t => {
+shot(S.a22, S.a23, t => {
   bg(); stars(); cam(960, 560, 1);
   g.strokeStyle = C.r2; g.lineWidth = 6; g.beginPath(); g.moveTo(200, 360); g.lineTo(1720, 360); g.stroke();
   const pin = (x, tt, tag, line) => { if (t < tt) return; ring(x, 360, 26, t, tt); circle(x, 360, 14, C.sun, C.sunD); label(x - 20, 270, tag, line, t, tt + .1, { w: 420 }); };
@@ -347,13 +374,13 @@ shot(151.95, 160.0, t => {
   const m = Math.floor(85 * eo(seg(t, wt('a22', 10), wt('a22', 11) + 1.2)));
   for (let i = 0; i < 85; i++) { const x = 420 + (i % 17) * 64, y = 520 + Math.floor(i / 17) * 64; g.fillStyle = i < m ? C.coral : C.r1; g.beginPath(); g.roundRect(x, y, 48, 48, 8); g.fill(); }
   if (t > wt('a22', 10)) T('85 MONTHS IN PRISON', 420, 900, { size: 44, w: 700, c: C.cream, id: '85' });
-  lower('U.S. Attorney\'s Office, SDNY · Sept. 29, 2025', t, 152.5, 159.8);
+  lower('U.S. Attorney\'s Office, SDNY · Sept. 29, 2025', t, S.a22 + .4, S.a23 - .2);
 });
 
 // 13 · the acquisition agreement: an expensive obligation
-shot(160.0, 169.3, t => {
+shot(S.a23, S.a25, t => {
   bg(); stars();
-  const k = eio(seg(t, 160.0, 166.5)), z = lz(.7, 1.9, k);
+  const k = eio(seg(t, S.a23, wt('a24', 9))), z = lz(.7, 1.9, k);
   cam(960, lerp(540, 610, k), z);
   sheet(560, 40, 800, 1100, { lines: 18, hi: t > wt('a24', 10) ? 11 : -1, seed: 3 });
   T('ACQUISITION AGREEMENT · ILLUSTRATIVE', 620, 90, { size: 18, w: 600, ls: 3, c: C.mist, id: 'agr', pass: true });
@@ -362,7 +389,7 @@ shot(160.0, 169.3, t => {
 });
 
 // 14 · the victim pays for the defence
-shot(169.3, 182.9, t => {
+shot(S.a25, S.a27, t => {
   bg(); stars(); cam(960, 560, 1);
   bank(300, 700, 90); T('JPMORGAN CHASE', 300, 760, { size: 22, w: 700, ls: 2, c: C.cream, align: 'center', id: 'jpm2' });
   person(1400, 640, 95, { long: true, c: C.coral, cd: C.coralD }); person(1640, 640, 90, { c: C.blue, cd: C.blueD });
@@ -375,41 +402,41 @@ shot(169.3, 182.9, t => {
 });
 
 // 15 · hero 3: $115M of legal bills inside the $175M company
-shot(182.9, 197.8, t => {
-  bg(); stars(); cam(150, -20, lz(.78, .72, seg(t, 182.9, 197.8)));
+shot(S.a27, S.a28, t => {
+  bg(); stars(); cam(150, -20, lz(.78, .72, seg(t, S.a27, S.a28)));
   rrect(-A175 / 2, -A175 / 2, A175, A175, 14, C.r2, C.r1);
   const side = A175 * Math.sqrt(115 / 175), f = eo(seg(t, wt('a27', 17) - .2, wt('a27', 17) + 1.4));
   if (f > 0) rrect(-A175 / 2, A175 / 2 - side * f, side * f, side * f, 12, C.coral, C.coralD);
   scr(); const [bx2, by2] = toS(-A175 / 2, -A175 / 2);
-  label(bx2 + 30, by2 + 70, 'THE PURCHASE PRICE', '$175,000,000', t, 183.0, { w: 520, c: C.mist });
+  label(bx2 + 30, by2 + 70, 'THE PURCHASE PRICE', '$175,000,000', t, S.a27 + .1, { w: 520, c: C.mist });
   if (f > .5) { const [lx, ly] = toS(-A175 / 2 + 30, A175 / 2 - side * f + 90); label(lx, ly, 'COMBINED LEGAL BILLS, LATE 2025 (PER THE BANK)', '$115,000,000', t, wt('a27', 17) + .4, { w: 640, c: C.cream }); }
   if (t > wt('a27', 28)) { const m = Math.floor(12 * seg(t, wt('a27', 28) - 2, wt('a27', 28) + .6)); for (let i = 0; i < 12; i++) { g.fillStyle = i < m ? C.sun : C.r1; g.beginPath(); g.roundRect(1240 + i * 46, 900, 36, 36, 6); g.fill(); } T('2026 · STILL IN COURT', 1240, 880, { size: 18, w: 600, ls: 3, c: C.mist, id: '2026', pass: true }); }
-  lower('JPMorgan Chase court filing, Oct. 2025, as reported by Fortune and Bloomberg Law', t, 189.6, 197.6);
+  lower('JPMorgan Chase court filing, Oct. 2025, as reported by Fortune and Bloomberg Law', t, wt('a27', 17), S.a28 - .2);
 });
 
 // 16 · December 3: a pause on payments
-shot(197.8, 205.75, t => {
-  bg(); stars(); cam(960, 560, lz(1, 1.05, seg(t, 197.8, 205.75)));
-  const a = clamp(spring((t - 198.0) / .5, 9, .45), 0, 1.1);
+shot(S.a28, S.a29, t => {
+  bg(); stars(); cam(960, 560, lz(1, 1.05, seg(t, S.a28, S.a29)));
+  const a = clamp(spring((t - S.a28 - .2) / .5, 9, .45), 0, 1.1);
   g.save(); g.translate(760, 540); g.scale(a, a); halo(0, 0, 170); rrect(-200, -220, 400, 440, 30, C.cream, C.creamD); rrect(-200, -220, 400, 110, 30, C.coral, C.coralD); g.fillStyle = C.coral; g.fillRect(-200, -150, 400, 40);
   T('DEC', 0, -140, { size: 50, w: 700, c: C.cream, align: 'center', ls: 6, id: 'dec' }); T('3', 0, 120, { size: 240, w: 700, c: C.ink, align: 'center', id: 'd3' }); g.restore();
   if (t > wt('a28', 8)) { const k = clamp(spring((t - wt('a28', 8)) / .45, 9, .45), 0, 1.1); g.save(); g.translate(1260, 540); g.scale(k, k); circle(0, 0, 110, C.sun, C.sunD); rrect(-44, -55, 30, 110, 8, C.ink); rrect(14, -55, 30, 110, 8, C.ink); g.restore();
     label(1110, 760, 'DECEMBER 3, 2026', 'Further payments paused', t, wt('a28', 8) + .2, { w: 520 }); }
-  lower('Bloomberg Law; Law360 · Dec. 2026', t, 198.3, 205.5);
+  lower('Bloomberg Law; Law360 · Dec. 2026', t, S.a28 + .5, S.a29 - .2);
 });
 
 // 17 · imaginary college students
-shot(205.75, 213.9, t => {
-  bg(); stars(); cam(Math.sin(t * .2) * 40, 0, lz(.9, .6, seg(t, 205.75, 213.9)));
+shot(S.a29, S.a30, t => {
+  bg(); stars(); cam(Math.sin(t * .2) * 40, 0, lz(.9, .6, seg(t, S.a29, S.a30)));
   for (let n = 0; n < 220; n++) { const c = CONS[n]; student(c.x * 1.1 + Math.sin(t * .3 + n) * 8, c.y * 1.1 + Math.cos(t * .27 + n) * 8, 11, { hollow: !c.real }); }
   scr(); label(96, 200, 'FIVE YEARS LATER', 'Still paying for imaginary students', t, wt('a29', 15), { w: 640 });
 });
 
 // 18 · hundreds of profiles; several turn coral; the title
 const PROF = Array.from({ length: 220 }, (_, i) => { const a = hash(i * 1.3) * 6.283, r = 300 + Math.sqrt(hash(i * 2.9)) * 2600; return { x: Math.cos(a) * r, y: Math.sin(a) * r * .6, red: hash(i * 5.1) < .06, rot: (hash(i * 8.3) - .5) * .4 }; });
-shot(213.9, DUR, t => {
+shot(S.a30, 1e9, t => {
   bg(); stars();
-  const k = eio(seg(t, 213.9, 219.6)), z = lz(2.2, .32, k);
+  const k = eio(seg(t, S.a30, S.a30 + 5.2)), z = lz(2.2, .32, k);
   cam(0, 0, z);
   // the Frank table at the centre, shrinking away
   rrect(-180, -120, 360, 240, 16, C.r1); for (let r = 0; r < 8; r++) { g.fillStyle = C.r2; g.fillRect(-150, -90 + r * 24, 300, 14); }
@@ -417,25 +444,25 @@ shot(213.9, DUR, t => {
     g.save(); g.translate(p.x, p.y); g.rotate(p.rot); rrect(-70, -95, 140, 190, 10, turned ? C.coral : C.cream, turned ? C.coralD : C.creamD);
     circle(0, -30, 26, turned ? C.coralD : C.creamD); rrect(-40, 0, 80, 44, 20, turned ? C.coralD : C.creamD); g.fillStyle = turned ? C.coralD : C.creamD; g.fillRect(-50, 60, 100, 10); g.restore(); }
   scr();
-  if (t > 220.3) { g.fillStyle = C.night; g.globalAlpha = .82 * eo(seg(t, 220.3, 220.9)); g.fillRect(0, 0, W, H); g.globalAlpha = 1;
-    rise('THE ENSH*TTIFICATION', 960, 500, t, 220.6, { size: 120, align: 'center', c: C.cream, id: 'title1', ls: 2 });
-    rise('OF FORBES', 960, 640, t, 221.1, { size: 120, align: 'center', c: C.sun, id: 'title2', ls: 2 }); }
+  if (t > TT) { g.fillStyle = C.night; g.globalAlpha = .82 * eo(seg(t, TT, TT + .6)); g.fillRect(0, 0, W, H); g.globalAlpha = 1;
+    rise('THE ENSH*TTIFICATION', 960, 500, t, TT + .3, { size: 120, align: 'center', c: C.cream, id: 'title1', ls: 2 });
+    rise('OF FORBES', 960, 640, t, TT + .8, { size: 120, align: 'center', c: C.sun, id: 'title2', ls: 2 }); }
 });
 
 // ---------------- events for the mix ----------------
 const EV = []; const ev = (t, type, o = {}) => EV.push({ t: +t.toFixed(3), type, ...o });
-ev(.35, 'blip', { g: .6 }); ev(1.3, 'whoosh', { d: 9 }); ev(1.5, 'wipe'); ev(4.9, 'lock');
-ev(12.2, 'dive'); ev(12.9, 'lock'); ev(wt('a03', 7), 'pop'); ev(wt('a04', 0) - .2, 'lock', { bell: 1 });
+ev(0, 'blip', { g: .6 }); ev(wt('c01', 11), 'fall', { d: 2.2 }); ev(S.c02, 'shimmer'); ev(S.c03, 'hit'); ev(S.a01 + .1, 'whoosh', { d: 9 }); ev(S.a01 + .2, 'wipe'); ev(wt('a01', 7), 'lock');
+ev(S.a03, 'dive'); ev(S.a03 + .5, 'lock'); ev(wt('a03', 7), 'pop'); ev(wt('a04', 0) - .2, 'lock', { bell: 1 });
 LIFE.forEach(([w, id, i]) => ev(wt(id, i), 'pop'));
 ev(wt('a09', 1), 'lock'); ev(wt('a11', 10), 'fall', { d: 2.4 }); ev(wt('a12', 5) - .1, 'hit', { low: 1 });
 ev(wt('a13', 6), 'blips', { n: 8 }); ev(wt('a13', 21), 'hit'); ev(wt('a14', 2) - .2, 'whoosh', { d: .6 });
 ev(wt('a15', 4), 'ticks', { d: 3 }); ev(wt('a15', 16), 'lock', { bell: 1 }); ev(wt('a16', 1), 'shimmer'); ev(wt('a17', 0) - .4, 'dive');
-ev(wt('a18', 4), 'thump'); ev(wt('a18', 20), 'pop'); ev(115.8, 'whoosh', { d: 5.5 }); ev(wt('a19', 22), 'hit', { low: 1 });
+ev(wt('a18', 4), 'thump'); ev(wt('a18', 20), 'pop'); ev(S.a19 + .3, 'whoosh', { d: 5.5 }); ev(wt('a19', 22), 'hit', { low: 1 });
 ev(wt('a20', 9), 'blips', { n: 12 }); ev(wt('a20', 27), 'fall', { d: 1.2 }); ev(wt('a20', 33), 'lock', { bell: 1 });
 ev(wt('a22', 2), 'lock'); ev(wt('a22', 9), 'lock'); ev(wt('a22', 10), 'ticks', { d: 1.4 });
-ev(160.0, 'paper'); ev(wt('a24', 10), 'lock', { bell: 1 }); ev(wt('a25', 5), 'coins', { d: 6 }); ev(wt('a26', 6), 'hit');
-ev(wt('a27', 17) - .2, 'rise', { d: 1.6 }); ev(198.0, 'pop'); ev(wt('a28', 8), 'lock'); ev(213.9, 'whoosh', { d: 5.7 });
-ev(wt('a30', 9), 'blips', { n: 6 }); ev(220.6, 'hit', { low: 1, title: 1 });
+ev(S.a23, 'paper'); ev(wt('a24', 10), 'lock', { bell: 1 }); ev(wt('a25', 5), 'coins', { d: 6 }); ev(wt('a26', 6), 'hit');
+ev(wt('a27', 17) - .2, 'rise', { d: 1.6 }); ev(S.a28 + .2, 'pop'); ev(wt('a28', 8), 'lock'); ev(S.a30, 'whoosh', { d: 5.7 });
+ev(wt('a30', 9), 'blips', { n: 6 }); ev(TT + .3, 'hit', { low: 1, title: 1 }); EV.push({ t: 0, type: 'meta', S, TT, DUR });
 window.EV = EV.sort((a, b) => a.t - b.t);
 window.STARTS = S;
 
@@ -445,7 +472,7 @@ window.render = (t) => {
   const s = SH.find(s => t >= s.t0 && t < s.t1) || SH[SH.length - 1];
   g.setTransform(1, 0, 0, 1, 0, 0); s.fn(t);
   // dissolve-free fade in/out at the very ends only
-  const f = Math.min(seg(t, 0, .3), 1 - seg(t, DUR - .6, DUR)); if (f < 1) { scr(); g.fillStyle = C.night; g.globalAlpha = 1 - f; g.fillRect(0, 0, W, H); g.globalAlpha = 1; }
+  const f = 1 - seg(t, DUR - .6, DUR);   // no fade-in: frame 1 is the hook if (f < 1) { scr(); g.fillStyle = C.night; g.globalAlpha = 1 - f; g.fillRect(0, 0, W, H); g.globalAlpha = 1; }
 };
 window.TEXTS = (t) => { window.render(t); return TX.slice(); };
 window.READY = true;

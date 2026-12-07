@@ -30,18 +30,21 @@ def sec(t0, t1, kind):
         if kind == 'air':
             n(t, 'vibraphone_bowed', f'{ch[0]}3', BAR * .95, .28, -.2, .7); n(t, 'vibraphone_bowed', f'{ch[2]}3', BAR * .95, .22, .2, .7)
         t += BAR; bar += 1
-sec(0.0, 12.2, 'air'); sec(12.2, 45.8, 'pulse'); sec(45.8, 73.4, 'tense'); sec(73.4, 115.3, 'pulse')
-sec(115.3, 152.0, 'tense'); sec(152.0, 160.0, 'air'); sec(160.0, 213.9, 'drive'); sec(213.9, 220.4, 'tense')
+meta = next(e for e in E if e['type'] == 'meta'); SS = meta['S']; TT = meta['TT']
+sec(0.0, SS['a01'], 'tense'); sec(SS['a01'], SS['a03'], 'air'); sec(SS['a03'], SS['a08'], 'pulse'); sec(SS['a08'], SS['a13'], 'tense'); sec(SS['a13'], SS['a19'], 'pulse')
+sec(SS['a19'], SS['a22'], 'tense'); sec(SS['a22'], SS['a23'], 'air'); sec(SS['a23'], SS['a30'], 'drive'); sec(SS['a30'], TT, 'tense')
 for e in E:
+    if e['type'] == 'meta': continue
     if e['type'] == 'lock' and e.get('bell'): n(e['t'], 'glockenspiel', 'A5', .8, .3, .3, .6)
     if e['type'] == 'hit' and e.get('low'): n(e['t'], 'timpani', 'D2', 1.5, .5, 0, .8); n(e['t'], 'contrabass_pizz', 'D2', 1.4, .7, 0)
 # title: a held chord and a low hit
-for p, pan in [('D3', -.3), ('A3', -.1), ('F4', .1), ('D5', .3)]: n(220.6, 'vibraphone_bowed', p, 5.5, .35, pan, .8)
+for p, pan in [('D3', -.3), ('A3', -.1), ('F4', .1), ('D5', .3)]: n(TT + .3, 'vibraphone_bowed', p, 5.5, .35, pan, .8)
 music = S.render(notes, dur=DUR + 1); music = S.room(music, size=.45, mix=.2)
 # foley of the instrument
 fx = np.zeros((N, 2), np.float32)
 def nb(d, lo, hi, tau): return X.bp(X.noise(d), lo, hi) * X.env_exp(d, tau)
 for e in E:
+    if e['type'] == 'meta': continue
     t, ty, gg = e['t'], e['type'], e.get('g', 1.0)
     if ty == 'blip': add(fx, X.ding(.35 * gg), t, .3, 0)
     elif ty == 'blips':
