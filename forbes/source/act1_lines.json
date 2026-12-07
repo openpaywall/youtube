@@ -1,0 +1,251 @@
+[
+ {
+  "id": "a01",
+  "sub": "In September 2021, America's largest bank spent $175 million acquiring a company that helped college students apply for financial aid.",
+  "text": "In September twenty twenty-one, America's largest bank spent one hundred and seventy-five million dollars acquiring a company that helped college students apply for financial aid.",
+  "voice": "bf_emma",
+  "lang": "en-gb",
+  "speed": 1.0,
+  "asr": "In September 2021, America's largest bank spent $175 million, acquiring a company that helped college students apply for financial aid"
+ },
+ {
+  "id": "a03",
+  "sub": "It was called Frank. Its founder, Charlie Javice, was a young entrepreneur with a compelling personal story, millions of purported customers and a particularly useful credential.",
+  "text": "It was called Frank. Its founder, Charlie Javice, was a young entrepreneur with a compelling personal story, millions of purported customers and a particularly useful credential.",
+  "voice": "bf_emma",
+  "lang": "en-gb",
+  "speed": 1.0,
+  "asr": "It was called Frank. Its founder, Charlie Javice, was a young entrepreneur with a compelling personal story, millions of purported customers, and a particularly useful credential"
+ },
+ {
+  "id": "a04",
+  "sub": "Forbes 30 Under 30.",
+  "text": "Forbes thirty under thirty.",
+  "voice": "bf_emma",
+  "lang": "en-gb",
+  "speed": 1.0
+ },
+ {
+  "id": "a05",
+  "sub": "For JPMorgan Chase, the acquisition made sense.",
+  "text": "For J P Morgan Chase, the acquisition made sense.",
+  "voice": "bf_emma",
+  "lang": "en-gb",
+  "speed": 1.0,
+  "asr": "For JP Morgan Chase, the acquisition made sense"
+ },
+ {
+  "id": "a06",
+  "sub": "College students eventually become professionals. Professionals need mortgages, credit cards, investment accounts and retirement plans.",
+  "text": "College students eventually become professionals. Professionals need mortgages, credit cards, investment accounts and retirement plans.",
+  "voice": "bf_emma",
+  "lang": "en-gb",
+  "speed": 1.0
+ },
+ {
+  "id": "a07",
+  "sub": "Acquire the relationship early enough, and a relatively inexpensive customer today could become an enormously profitable one over the next forty years.",
+  "text": "Acquire the relationship early enough, and a relatively inexpensive customer today could become an enormously profitable one over the next forty years.",
+  "voice": "bf_emma",
+  "lang": "en-gb",
+  "speed": 1.0
+ },
+ {
+  "id": "a08",
+  "sub": "There was, however, a slight discrepancy in the number of customers.",
+  "text": "There was, however, a slight discrepancy in the number of customers.",
+  "voice": "bf_emma",
+  "lang": "en-gb",
+  "speed": 1.0
+ },
+ {
+  "id": "a09",
+  "sub": "About four million of them.",
+  "text": "About four million of them.",
+  "voice": "bf_emma",
+  "lang": "en-gb",
+  "speed": 1.0
+ },
+ {
+  "id": "a10",
+  "sub": "When JPMorgan began examining Frank's business, Javice and her chief growth officer were confronted with a fairly straightforward mathematical problem.",
+  "text": "When J P Morgan began examining Frank's business, Javice and her chief growth officer were confronted with a fairly straightforward mathematical problem.",
+  "voice": "bf_emma",
+  "lang": "en-gb",
+  "speed": 1.0,
+  "asr": "When JP Morgan began examining Frank's business, Javice and her chief growth officer were confronted with a fairly straightforward mathematical problem"
+ },
+ {
+  "id": "a11",
+  "sub": "They had represented that Frank had 4.25 million users. In reality, it had approximately 300,000.",
+  "text": "They had represented that Frank had four point two five million users. In reality, it had approximately three hundred thousand.",
+  "voice": "bf_emma",
+  "lang": "en-gb",
+  "speed": 1.0,
+  "asr": "They had represented that Frank had 4.25 million users. In reality, it had approximately 300,000"
+ },
+ {
+  "id": "a12",
+  "sub": "They were short by about 93 percent.",
+  "text": "They were short by about ninety-three percent.",
+  "voice": "bf_emma",
+  "lang": "en-gb",
+  "speed": 1.0,
+  "asr": "They were short by about 93%"
+ },
+ {
+  "id": "a13",
+  "sub": "According to federal prosecutors, Javice initially approached her director of engineering about generating artificial customer records. He questioned the legality of the request and declined.",
+  "text": "According to federal prosecutors, Javice initially approached her director of engineering about generating artificial customer records. He questioned the legality of the request and declined.",
+  "voice": "bf_emma",
+  "lang": "en-gb",
+  "speed": 1.0
+ },
+ {
+  "id": "a14",
+  "sub": "So Javice hired someone else.",
+  "text": "So Javice hired someone else.",
+  "voice": "bf_emma",
+  "lang": "en-gb",
+  "speed": 1.0,
+  "asr": "So Javice hired someone else"
+ },
+ {
+  "id": "a15",
+  "sub": "An outside data scientist produced a synthetic database containing millions of entries. An independent vendor subsequently confirmed that the database contained the requisite number of rows.",
+  "text": "An outside data scientist produced a synthetic database containing millions of entries. An independent vendor subsequently confirmed that the database contained the requisite number of rows.",
+  "voice": "bf_emma",
+  "lang": "en-gb",
+  "speed": 1.0
+ },
+ {
+  "id": "a16",
+  "sub": "The rows existed.",
+  "text": "The rows existed.",
+  "voice": "bf_emma",
+  "lang": "en-gb",
+  "speed": 1.0,
+  "asr": "The rows existed"
+ },
+ {
+  "id": "a17",
+  "sub": "The customers did not.",
+  "text": "The customers did not.",
+  "voice": "bf_emma",
+  "lang": "en-gb",
+  "speed": 1.0
+ },
+ {
+  "id": "a18",
+  "sub": "Meanwhile, Javice and her colleague acquired another database containing information on approximately 4.5 million students. This one cost them $105,000.",
+  "text": "Meanwhile, Javice and her colleague acquired another database containing information on approximately four point five million students. This one cost them a hundred and five thousand dollars.",
+  "voice": "bf_emma",
+  "lang": "en-gb",
+  "speed": 1.0,
+  "asr": "Meanwhile, Javice and her colleague acquired another database containing information on approximately 4.5 million students. This one cost them $105,000"
+ },
+ {
+  "id": "a19",
+  "sub": "The difference between what JPMorgan paid for the entire company and what Javice paid for that commercially available data was roughly $174.9 million.",
+  "text": "The difference between what J P Morgan paid for the entire company and what Javice paid for that commercially available data was roughly one hundred and seventy-four point nine million dollars.",
+  "voice": "bf_emma",
+  "lang": "en-gb",
+  "speed": 1.0,
+  "asr": "The difference between what JP Morgan paid for the entire company and what Javice paid for that commercially available data was roughly $174.9 million"
+ },
+ {
+  "id": "a20",
+  "sub": "And when the bank finally attempted to market its services to a sample of these supposed customers, it discovered something peculiar. According to its subsequent lawsuit, only about a quarter of the emails reached their intended destinations. Of those, approximately one percent were opened.",
+  "text": "And when the bank finally attempted to market its services to a sample of these supposed customers, it discovered something peculiar. According to its subsequent lawsuit, only about a quarter of the emails reached their intended destinations. Of those, approximately one percent were opened.",
+  "voice": "bf_emma",
+  "lang": "en-gb",
+  "speed": 1.0,
+  "asr": "And when the bank finally attempted to market its services to a sample of these supposed customers, it discovered something peculiar. According to its subsequent lawsuit, only about a quarter of the emails reached their intended destinations. Of those, approximately 1% were opened"
+ },
+ {
+  "id": "a21",
+  "sub": "Four million customer relationships, apparently, and hardly anyone interested in hearing from their new bank.",
+  "text": "Four million customer relationships, apparently, and hardly anyone interested in hearing from their new bank.",
+  "voice": "bf_emma",
+  "lang": "en-gb",
+  "speed": 1.0
+ },
+ {
+  "id": "a22",
+  "sub": "Javice was convicted in March 2025. Six months later, she was sentenced to 85 months in prison.",
+  "text": "Javice was convicted in March twenty twenty-five. Six months later, she was sentenced to eighty-five months in prison.",
+  "voice": "bf_emma",
+  "lang": "en-gb",
+  "speed": 1.0,
+  "asr": "Javice was convicted in March 2025. Six months later, she was sentenced to 85 months in prison"
+ },
+ {
+  "id": "a23",
+  "sub": "But the truly extraordinary part of this story was still unfolding.",
+  "text": "But the truly extraordinary part of this story was still unfolding.",
+  "voice": "bf_emma",
+  "lang": "en-gb",
+  "speed": 1.0
+ },
+ {
+  "id": "a24",
+  "sub": "Because buried somewhere in the acquisition agreement was a particularly expensive obligation.",
+  "text": "Because buried somewhere in the acquisition agreement was a particularly expensive obligation.",
+  "voice": "bf_emma",
+  "lang": "en-gb",
+  "speed": 1.0
+ },
+ {
+  "id": "a25",
+  "sub": "JPMorgan was required to advance legal expenses associated with defending the former executives.",
+  "text": "J P Morgan was required to advance legal expenses associated with defending the former executives.",
+  "voice": "bf_emma",
+  "lang": "en-gb",
+  "speed": 1.0,
+  "asr": "JP Morgan was required to advance legal expenses associated with defending the former executives"
+ },
+ {
+  "id": "a26",
+  "sub": "The bank that had been defrauded was now financing the defence of the people convicted of defrauding it.",
+  "text": "The bank that had been defrauded was now financing the defence of the people convicted of defrauding it.",
+  "voice": "bf_emma",
+  "lang": "en-gb",
+  "speed": 1.0
+ },
+ {
+  "id": "a27",
+  "sub": "By late 2025, according to the bank, the combined legal bills for Javice and her co-defendant had reached $115 million. JPMorgan continued challenging those expenses in court throughout 2026.",
+  "text": "By late twenty twenty-five, according to the bank, the combined legal bills for Javice and her co-defendant had reached one hundred and fifteen million dollars. J P Morgan continued challenging those expenses in court throughout twenty twenty-six.",
+  "voice": "bf_emma",
+  "lang": "en-gb",
+  "speed": 1.0,
+  "asr": "By late 2025, according to the bank, the combined legal bills for Javice and her co-defendant had reached $115 million. JP Morgan continued challenging those expenses in court throughout 2026"
+ },
+ {
+  "id": "a28",
+  "sub": "On December 3, a judge granted the bank a temporary reprieve from further payments while another legal challenge was considered.",
+  "text": "On December third, a judge granted the bank a temporary reprieve from further payments while another legal challenge was considered.",
+  "voice": "bf_emma",
+  "lang": "en-gb",
+  "speed": 1.0,
+  "asr": "On December 3, a judge granted the bank a temporary reprieve from further payments while another legal challenge was considered"
+ },
+ {
+  "id": "a29",
+  "sub": "Five years after purchasing Frank, JPMorgan was still discovering how expensive those imaginary college students could be.",
+  "text": "Five years after purchasing Frank, J P Morgan was still discovering how expensive those imaginary college students could be.",
+  "voice": "bf_emma",
+  "lang": "en-gb",
+  "speed": 1.0,
+  "asr": "Five years after purchasing Frank, JP Morgan was still discovering how expensive those imaginary college students could be"
+ },
+ {
+  "id": "a30",
+  "sub": "And Charlie Javice wasn't even the most recent Forbes 30 Under 30 recipient to go to prison.",
+  "text": "And Charlie Javice wasn't even the most recent Forbes thirty under thirty recipient to go to prison.",
+  "voice": "bf_emma",
+  "lang": "en-gb",
+  "speed": 1.0,
+  "asr": "And Charlie Javice wasn't even the most recent Forbes 30 under 30 recipient to go to prison"
+ }
+]
