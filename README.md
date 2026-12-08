@@ -13,3 +13,9 @@ To download a video: open its file on GitHub and press the download (⤓) button
 ## Rebuilding
 
 Each `source/` folder rebuilds its film inside a [Lemo-Opuscar](https://github.com/lemomo-ai/lemo-opuscar) clone: copy it to `films/<name>/` there and run its `build.sh` (Bark Rothko) or the commands in its TREATMENT. Credits and licences are in each `CREDITS` file.
+
+## Forbes · first minute, 60s spy-titles style
+
+- `forbes/spy-1min/Forbes_Spy_1min_1080p24.mp4`: 0:57, 1920×1080, 24 fps, −14 LUFS, no burned subtitles
+- `forbes/spy-1min/stems/`: narration, music, sfx (FLAC)
+- `forbes/spy-1min/source/`: page code, mix script, treatment
