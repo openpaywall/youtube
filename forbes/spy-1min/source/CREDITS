@@ -1,0 +1,14 @@
+ENSH*TTIFICATION: The Enshittification of Forbes. First minute, 60s Spy Title Sequence style.
+
+CODE
+- paper.js, glyph.js, chars.js, lib.js adapted from Lemo-Opuscar (styles/spy-titles/demo, core/lib.js), MIT License, (c) 2026 Lemomo (LemoLab). https://github.com/lemomo-ai/lemo-opuscar
+- opentype.js 1.3.4, Frederik De Bleser, MIT License (vendor/)
+
+FONTS (SIL Open Font License 1.1): League Gothic and League Spartan, The League of Moveable Type (fonts/, licence texts included)
+
+VOICE: Kokoro TTS (Apache-2.0), voice bf_emma: the approved narration, unchanged.
+
+MUSIC: original score in mix.py, played with Lemo-Opuscar's sampler. CC0 samples only: VS Chamber Orchestra Community Edition (Versilian Studios), VCSL, FreePats, Karoryfer Samples.
+SOUND EFFECTS: synthesized in mix.py.
+
+Grammar references only, no material used: Saul Bass title sequences; Kuntzel + Deygas, Catch Me If You Can (2002).
