@@ -1,0 +1,11 @@
+ENSHITTIFICATION · Canada — "Canada Got Bigger. You Didn't Get Richer." (Broadcast News Package edition)
+
+Narration: the existing ENSHITTIFICATION Canada narration (synthetic voice), reused word for word.
+Picture: every graphic drawn in code on a Canvas 2D page (main.js + beats.js); no generated images.
+  Style: Broadcast News Package (lemo-opuscar style library), rebuilt with the ENSHITTIFICATION brand:
+  the engraved E, the red asterisk and the torn-paper wordmark from the channel's own parts.
+Map data: Natural Earth via world-atlas 2.0.2 (public domain), projected with d3-geo.
+Fonts: Barlow Condensed, IBM Plex Mono, IM Fell English (SIL Open Font License; licence files in fonts/).
+Music: original 120 BPM news theme, played on VSCO 2 Community Edition and VCSL samples (CC0) via the library sampler.
+Foley: synthesised (core/audio/sfx).
+Facts: see FACTS.md (same verified claims as the original film).
