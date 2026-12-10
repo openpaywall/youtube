@@ -1,0 +1,36 @@
+<!doctype html><meta charset=utf-8><style>
+@font-face{font-family:'BC';font-weight:800;src:url(fonts/bc800.woff2)}
+@font-face{font-family:'BC';font-weight:600;src:url(fonts/bc600.woff2)}
+@font-face{font-family:'BS';font-weight:600;src:url(fonts/b600.woff2)}
+@font-face{font-family:'PM';font-weight:600;src:url(fonts/mono600.woff2)}
+html,body{margin:0;background:#090909}canvas{display:block;width:1280px;height:720px}</style>
+<canvas id=c width=1920 height=1080></canvas>
+<script type=module>
+import * as E from './engine.js';
+const {C,F,text,rect,tw}=E; const c=document.getElementById('c'); const x=c.getContext('2d'); E.setCtx(x);
+await document.fonts.load(F.h(100)); await document.fonts.load(F.h6(100)); await document.fonts.load(F.b6(40)); await document.fonts.load(F.m6(30));
+const v=new URLSearchParams(location.search).get('v')||'a';
+function bg(){ rect(0,0,1920,1080,C.bk); const g=x.createRadialGradient(700,600,100,700,600,1300); g.addColorStop(0,'#1c1c1c'); g.addColorStop(1,'#060606'); x.fillStyle=g; x.fillRect(0,0,1920,1080); }
+function mark(){ text('ENSH*TTIFICATION',70,95,F.h(54),C.ow,'left',3); }
+function block(s,xx,yy,sz,fill,ink){ const w=tw(s,F.h(sz),1); rect(xx-14,yy-sz*.82,w+28,sz*.98,fill); text(s,xx,yy,F.h(sz),ink,'left',1); return w; }
+bg();
+if(v==='a'){
+  // shelf
+  rect(0,840,1920,26,'#2c2c2c'); rect(0,866,1920,214,'#121212');
+  const bw=250,bh=380,y0=460, xs=[90,400,710], ps=['$2.99','$3.49','$3.69'];
+  xs.forEach((bx,i)=>{ E.cerealBox(bx,y0,bw,bh,0); E.priceTag(bx+10,y0+bh+40,bw-20,120,ps[i],i===2,'USD'); });
+  text('SAME BOX.',1060,420,F.h(200),C.ow,'left',2);
+  block('3 PRICES.',1074,640,200,C.rd,C.ow);
+  text('WHO DECIDED WHAT YOU PAY?',1064,790,F.h6(62),'#bdbab2','left',2);
+  mark();
+} else {
+  rect(0,860,1920,26,'#2c2c2c'); rect(0,886,1920,194,'#121212');
+  E.esl(70,390,900,'?',{q:true,name:'YOUR PRICE'});
+  const L=['THE DEATH','OF THE']; L.forEach((s,i)=>text(s,1060,330+i*175,F.h(190),C.ow,'left',2));
+  const sz=E.fit('PRICE TAG',F.h,200,780,1); block('PRICE TAG',1074,700,sz,C.rd,C.ow);
+  mark();
+}
+// vignette
+const g=x.createRadialGradient(960,540,700,960,540,1400); g.addColorStop(0,'rgba(0,0,0,0)'); g.addColorStop(1,'rgba(0,0,0,.4)'); x.fillStyle=g; x.fillRect(0,0,1920,1080);
+window.READY=true;
+</script>
