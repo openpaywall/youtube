@@ -1,0 +1,333 @@
+# CH1 The most expensive box of cereal
+There is a box of corn flakes that costs two dollars and ninety-nine cents.
+Unless, of course, you're the person being charged three dollars and forty-nine cents.
+Or three dollars and sixty-nine cents.
+Same cereal. Same supermarket. Same time of day.
+Three different prices.
+In September 2025, researchers recruited 437 people across four American cities to participate in an unusually revealing grocery shopping experiment.
+They asked volunteers to open Instacart, select designated grocery stores and add identical products to their shopping carts.
+What they discovered was that the price of groceries had become considerably less objective than most shoppers probably imagined.
+At a Safeway in Washington, a box of corn flakes was being offered at three different prices. The most expensive was twenty-three percent higher than the cheapest.
+In Seattle, shoppers assembling an identical basket of groceries were presented with five different totals.
+The cheapest came to $114.34.
+The most expensive, $123.93.
+A difference of nearly ten dollars for purchasing precisely the same things.
+Not because one customer had forgotten a coupon. Not because somebody had chosen organic eggs or premium coffee.
+They were looking at different versions of the same store.
+And until researchers assembled hundreds of people to compare their screens, the individual shoppers had no particularly obvious way of knowing what was happening.
+That is a rather important distinction.
+When a supermarket raises its prices publicly, customers can see that something has become more expensive.
+When it experiments with different prices on different customers, each customer may believe that the price they're looking at is simply the price.
+For decades, retailers have competed to offer consumers the most attractive prices.
+Technology is now giving them the ability to investigate something considerably more profitable.
+How unattractive a price can become before you refuse to pay it.
+# CH2 Congratulations, you're the experiment
+Imagine you operate a supermarket.
+You sell a particular product for four dollars. Thousands of people purchase it every week.
+Would they still purchase it at four dollars and fifty cents?
+Perhaps.
+Would they purchase it at five dollars?
+You don't know.
+Historically, answering that question involved changing the price, waiting for customers to respond and hoping that nothing else had changed in the meantime.
+But online shopping makes a considerably more sophisticated experiment possible.
+You can expose different groups of customers to different prices simultaneously. You can observe how many complete their purchases, how many remove the item from their carts and how much revenue each price generates.
+You can repeat the process across hundreds of products.
+Eventually, you begin to develop a detailed understanding of precisely how sensitive customers are to price increases.
+Instacart offered retailers technology capable of conducting these experiments through its Eversight pricing platform.
+The company acknowledged in its own marketing materials that consumers participating in such experiments were unaware of their involvement.
+Now, there's nothing particularly revolutionary about a business testing its prices. Companies have done that for generations.
+The difference is the degree to which the experiment can be conducted invisibly.
+A supermarket changing the price of cereal from four dollars to five dollars is a visible commercial decision.
+A supermarket experimenting with several different prices across hundreds of customers can learn something about demand that no individual customer can learn about the supermarket.
+And the customer is contributing to that research every time they decide whether to make a purchase.
+In other words, the checkout process can become a source of experimental data.
+You aren't simply purchasing groceries.
+You're helping determine how much groceries could potentially cost.
+It is important to distinguish these experiments from surveillance pricing.
+Instacart says its tests were not based on customers' personal characteristics, shopping histories or demographic information.
+Different prices, in this case, do not establish that the company had individually assessed each customer's ability to pay.
+But they demonstrate the commercial infrastructure necessary to conduct experiments at a scale that would have been practically impossible in a conventional supermarket.
+And when those experiments became public, something interesting happened.
+The company stopped them.
+On December 22, 2025, less than two weeks after the investigation was published, Instacart announced that it would discontinue item-price testing across its platform.
+Public scrutiny had accomplished something the ordinary purchasing decisions of individual customers had not.
+But that wasn't the only problem Instacart had been dealing with that week.
+# CH3 Free delivery, plus the cost of delivery
+Four days before Instacart announced the end of its pricing experiments, the United States Federal Trade Commission announced a sixty-million-dollar settlement with the company.
+This was a separate matter.
+The FTC alleged that Instacart had advertised free delivery while requiring customers to pay other fees to receive their groceries.
+It also alleged that some customers entering free trials had subsequently been enrolled in paid subscriptions without adequate disclosure or informed consent.
+There were further allegations concerning how customers were directed toward credits rather than refunds when something went wrong with an order.
+What makes these practices particularly revealing is that none of them requires the advertised price of groceries to change.
+A supermarket can sell you a carton of milk for four dollars.
+The delivery platform can present that milk to you for four dollars.
+And the final transaction can still become considerably more expensive through delivery charges, service fees, subscriptions and other costs.
+Each individual component may appear relatively insignificant.
+The commercial opportunity emerges when these components are multiplied across millions of orders.
+The sixty-million-dollar settlement was intended to provide consumer refunds and require changes to the practices challenged by the FTC.
+But it illustrates something more fundamental about the modern shopping experience.
+The price that attracts you to a transaction and the amount you ultimately spend have increasingly become two different things.
+And once a company has persuaded you to spend twenty minutes assembling a shopping cart, it has acquired something else of commercial value.
+Your reluctance to start again.
+Anybody who has reached the final page of an online purchase, discovered another unexpected fee and completed the transaction anyway understands that feeling.
+You haven't necessarily decided the price is reasonable.
+You've decided that your time is worth something.
+That is an extremely useful thing for a business to understand.
+Especially when it already knows considerably more about you than the contents of your shopping cart.
+# CH4 Your loyalty card is a research instrument
+In Canada, more than seventeen million people belong to Loblaw's PC Optimum loyalty program.
+The proposition is familiar.
+You purchase groceries, collect points and eventually redeem those points against future purchases.
+The savings are real. For households struggling with rising food costs, those discounts can be genuinely useful.
+But the other half of the transaction is considerably less visible.
+Every time you associate a purchase with a loyalty account, you help create a record of your shopping behaviour.
+A single receipt tells a retailer very little about your life.
+Several years of receipts can reveal considerably more.
+Whether you tend to purchase expensive brands or cheaper alternatives. How frequently you shop. How often you respond to discounts. Whether you continue purchasing certain products after their prices increase.
+These are examples of the types of inferences transaction histories can potentially support, not claims about specific profiles Loblaw is known to maintain.
+But from a commercial perspective, understanding these behaviours is enormously valuable.
+A retailer can identify which customers are responsive to promotions and which customers appear less sensitive to price.
+It can learn which products are essential to particular groups of shoppers and which products consumers are willing to substitute.
+The loyalty program turns thousands of otherwise disconnected transactions into a longitudinal record of consumer behaviour.
+And the value of that information creates an interesting question.
+What happens when a customer no longer wants to participate?
+During the 2024 boycott of Loblaw, some Canadians decided to delete their PC Optimum accounts.
+Complaints subsequently reached the Office of the Privacy Commissioner of Canada.
+On March 5, 2026, the regulator published its findings.
+Customers requesting account deletion had encountered unreasonable delays. Some privacy inquiries had gone unanswered.
+But the more interesting discovery concerned what happened after an account had actually been closed.
+Loblaw removed certain identifying information while retaining historical records, including purchase transactions.
+The company maintained that its process anonymized the retained information.
+The Privacy Commissioner concluded that Loblaw had not adequately demonstrated that individuals could not be reidentified.
+The regulator also discovered that the separate PCid login account could remain unless the customer specifically requested its deletion or requested deletion of all personal information.
+Think about the distinction.
+You close the loyalty account. The historical record of your shopping behaviour may remain.
+Loblaw disagreed with aspects of the regulator's findings but agreed to an independent assessment and corrective action where necessary.
+This is not evidence that Loblaw uses those records to increase individual grocery prices.
+But it is evidence of something highly relevant to the future of shopping.
+Consumers can find it considerably easier to contribute valuable commercial information than to establish what ultimately happens to it.
+And in March 2026, Loblaw disclosed a separate security breach involving personal information.
+By October, the company had entered into a compliance agreement with the Privacy Commissioner requiring additional security measures.
+The convenience of a loyalty program, it turns out, comes with responsibilities extending far beyond remembering to scan your card.
+# CH5 The supermarket without permanent prices
+Over the past several years, a quiet technological transformation has been taking place inside Canadian supermarkets.
+The little pieces of paper displaying the prices of groceries are disappearing.
+In their place are electronic shelf labels.
+According to Loblaw's 2026 corporate disclosures, these labels had already been introduced in more than 1,099 of its grocery stores.
+They offer several obvious advantages.
+Employees no longer need to walk through an entire supermarket replacing hundreds of individual paper tags whenever prices change.
+The information displayed at the shelf can be synchronized with the checkout system.
+Promotional pricing can be updated more efficiently, and expiring products can potentially be discounted without requiring somebody to manually relabel them.
+In principle, this technology should produce a better shopping experience.
+And there is compelling evidence that the old system needed improvement.
+In 2025, Consumer Reports, The Guardian and the Food & Environment Reporting Network investigated twenty-six Kroger-owned supermarkets in the United States.
+They found expired promotional tags that resulted in customers being overcharged on more than 150 products.
+Where they identified an overcharge, the average discrepancy was $1.70 per item, or approximately eighteen percent.
+Investigators reported problems in fourteen of the twenty-six stores they visited.
+Kroger disputed suggestions that inadequate staffing was responsible and subsequently took steps to address pricing errors.
+Electronic shelf labels could help prevent exactly this kind of problem.
+But there is another side to eliminating the labour required to change prices.
+Once changing a price becomes practically effortless, the economics of changing it are different.
+A supplier involved in Loblaw's electronic label deployment describes the system as capable of updating shelf prices automatically and enabling dynamic pricing.
+The technological capability is not particularly controversial.
+The question is how that capability will be used.
+In July 2026, Loblaw publicly committed not to use surveillance pricing or surge pricing. The company says electronic labels are designed to improve accuracy and operational efficiency.
+It also notes that prices can legitimately differ between regions, stores, promotional periods and sales channels.
+Those distinctions matter.
+An electronic price tag does not establish that a supermarket is engaging in personalized pricing.
+A single public shelf display ordinarily presents the same price to everyone looking at it at the same time.
+Individualized prices would generally require some additional mechanism, such as an app, a personalized promotion or identification at checkout.
+The real issue is that the infrastructure required to change prices rapidly is becoming more widespread.
+And the commercial information required to understand individual customers is becoming more sophisticated.
+One technology tells a retailer how to change prices efficiently.
+The other can help it determine which prices different customers might tolerate.
+There is no technological law preventing those capabilities from being combined.
+Whether they are combined depends on corporate decisions, commercial incentives and the rules established by regulators.
+Which brings us to the uncomfortable question of why customers should be expected to rely exclusively on corporate assurances.
+# CH6 Canada has been here before
+In December 2017, Loblaw and George Weston publicly acknowledged their involvement in an industry-wide arrangement involving the prices of packaged bread.
+The arrangement operated between 2001 and 2015.
+For approximately fourteen years, Canadians had been purchasing an ordinary household staple from an industry in which participants were coordinating prices.
+The companies disclosed the arrangement to the Competition Bureau and received immunity from prosecution in exchange for their cooperation.
+Other participants were not necessarily as fortunate.
+In 2023, Canada Bread pleaded guilty to four criminal counts of price-fixing and received a fifty-million-dollar fine.
+It was the largest price-fixing fine imposed by a Canadian court at the time.
+Loblaw and George Weston subsequently reached a five-hundred-million-dollar class-action settlement, approved by courts in 2025.
+The total included ninety-six million dollars already distributed through Loblaw's earlier gift-card program and another four hundred and four million dollars in settlement payments.
+The claims period has since closed.
+Now, the bread case does not establish that Loblaw is engaging in surveillance pricing today.
+Price-fixing between businesses and personalized pricing are different practices involving different legal and commercial questions.
+But the case establishes why meaningful consumer protection cannot depend entirely on consumers trusting that commercial incentives will always produce appropriate behaviour.
+Most Canadians are not equipped to detect a coordinated pricing arrangement while buying bread.
+They're attempting to complete a weekly shopping trip.
+The imbalance becomes more significant when the market itself is concentrated.
+In its 2023 grocery market study, Canada's Competition Bureau concluded that the country needed greater competition in grocery retail.
+Loblaw, Sobeys, Metro, Costco and Walmart dominate much of the market.
+Loblaw alone operates multiple grocery banners across different price segments.
+A customer deciding to leave one supermarket might discover that another apparently competing store belongs to the same corporate group.
+And in some Canadian communities, the available alternatives are considerably more limited than they are in Toronto or Montreal.
+The usual economic defence of an unattractive price is that the customer can simply go somewhere else.
+That defence becomes less persuasive when the customer has few realistic alternatives.
+It becomes even less persuasive when the customer cannot reliably determine what prices those alternatives are offering.
+# CH7 The perfect price is different for everyone
+There is a concept in economics known as consumer surplus.
+Imagine you need to purchase a winter coat.
+You are prepared to spend three hundred dollars. You find one you like for two hundred.
+The difference between what you were willing to pay and what you actually paid is a form of economic benefit to you.
+You received something worth three hundred dollars to you personally and spent only two hundred acquiring it.
+From the perspective of a retailer, however, that remaining hundred dollars represents revenue it could potentially have collected.
+The problem is that the retailer doesn't know your maximum willingness to pay.
+Or at least, historically, it didn't.
+What happens when a company begins acquiring enough information to make increasingly accurate predictions about that number?
+In January 2025, the FTC published preliminary findings from an investigation into surveillance pricing intermediaries.
+These were companies providing sophisticated pricing services to retailers and other businesses.
+The regulator identified technologies capable of incorporating information such as browsing history, precise geographical location and even movements of a customer's mouse on a webpage.
+The intermediaries examined worked with at least 250 commercial clients.
+The findings did not establish that every one of those clients was using every available data source.
+But the range of information available was extraordinary.
+Consider what a retailer might potentially learn from a customer repeatedly returning to the same product page.
+Is the customer simply browsing?
+Are they comparing prices?
+Have they become increasingly likely to make a purchase?
+Are they running out of time?
+A conventional price tag cannot distinguish between somebody casually considering a purchase and somebody who urgently needs to make one.
+A sophisticated digital system may be able to infer that difference.
+And when the objective is to determine willingness to pay, urgency becomes economically valuable.
+The less flexibility you possess, the more a business might theoretically be able to charge you.
+That does not mean personalized pricing always produces higher prices. It can also generate discounts, make products more accessible and attract customers who would otherwise decline to purchase.
+But from the customer's perspective, the process becomes increasingly difficult to evaluate.
+You cannot tell whether an offer reflects a genuine discount unless you have some meaningful basis for comparing it.
+You cannot easily tell whether an individualized price is advantageous if everybody else is being shown something different.
+And the company setting the price possesses access to considerably more information about the transaction than you do.
+The marketplace begins to resemble a negotiation in which only one participant has been permitted to see the other participant's notes.
+# CH8 When algorithms influence the entire marketplace
+Personalized pricing is not the only way algorithms can affect the amount consumers spend.
+There is another possibility.
+Instead of trying to determine how much a particular individual might pay, a company can attempt to determine how its competitors will respond when it increases prices.
+In its 2023 antitrust lawsuit against Amazon, the FTC described an algorithm known internally as Project Nessie.
+According to the regulator's allegations, Amazon used the tool to identify products for which competing retailers were likely to follow its price increases.
+If competitors raised their prices in response, Amazon could potentially maintain its higher price without losing the competitive advantage that would ordinarily discourage such an increase.
+If competitors failed to follow, the price could be adjusted again.
+The FTC alleged that the system generated more than one billion dollars in additional profit for Amazon.
+Amazon disputed the regulator's characterization of the technology, describing it as an older pricing tool intended to address problems associated with competitive price matching.
+These are allegations in litigation, not a judicial finding that the system unlawfully manipulated prices.
+And this is not an example of individual surveillance pricing.
+But it illustrates another dimension of the same technological transformation.
+Businesses can increasingly use software to observe, predict and respond to commercial behaviour on a scale unavailable to ordinary consumers.
+Price comparison, once regarded as one of the great advantages of online shopping, depends on an assumption.
+That the prices being compared are independently established and sufficiently stable to provide useful information.
+If companies increasingly use systems that monitor and respond to one another's prices, the effectiveness of comparison shopping can become more complicated.
+The technology may still identify the cheapest available offer.
+It cannot necessarily tell you whether all the offers have become more expensive because of the way the market's participants interact.
+# CH9 Your grocery bill becomes a regulatory problem
+By 2026, the issue had attracted substantially greater regulatory attention.
+In October, the FTC ordered nine major businesses to provide information about the potential use of personal data in setting prices and worker compensation.
+Walmart.
+Target.
+Uber.
+Lyft.
+DoorDash.
+Instacart.
+Delta.
+United.
+JetBlue.
+The orders were part of a market inquiry. Their existence does not establish that those companies have violated the law.
+But the range of industries involved demonstrates how broadly applicable the technology could become.
+The same underlying question can arise when you purchase groceries, request a ride or book a flight.
+Is the price determined principally by the cost and availability of the service?
+Or is personal information being used to estimate how much you individually might be prepared to spend?
+Different jurisdictions have started developing different answers to that problem.
+In November 2025, New York's Algorithmic Pricing Disclosure Act took effect, requiring covered businesses to notify consumers when prices are set using their personal data.
+Disclosure is not a prohibition.
+The law establishes a requirement to inform consumers rather than universally preventing personalized prices.
+Maryland took a more restrictive approach.
+Its Protection From Predatory Pricing Act became effective on October 1, 2026.
+The legislation restricts covered food retailers and delivery providers from certain dynamic and personal-data-based pricing practices, subject to its definitions and exceptions.
+There is a particularly interesting distinction between the two approaches.
+One seeks to tell customers when a pricing mechanism is being used.
+The other restricts certain uses of the mechanism itself.
+And the difference matters because knowing that an algorithm has determined your price does not necessarily tell you whether you are receiving a good price.
+A warning label provides information.
+It does not automatically provide bargaining power.
+In Toronto, city council voted in July 2026 to examine potential municipal measures against surveillance pricing in groceries, including groceries purchased online.
+A report is expected in the first quarter of 2027.
+That means Toronto has begun investigating what it can do. It does not mean the city has already implemented a ban.
+And this is where the technology appears to be moving considerably faster than the institutions attempting to regulate it.
+A retailer can introduce sophisticated pricing infrastructure across hundreds of stores.
+Legislators may spend years deciding precisely which applications of that infrastructure should be permitted.
+In the meantime, the responsibility for detecting questionable prices frequently remains with the person least equipped to investigate them.
+The shopper.
+# CH10 How to protect yourself
+So what can you actually do about this?
+Unfortunately, there is no single browser setting capable of making you invisible to the modern retail economy.
+But there are ways to improve your position.
+Start with the most useful piece of evidence available to you.
+The price itself.
+If you're shopping online, compare the same product at the same retailer, using the same delivery location and shopping method, both while logged into your account and while browsing as a guest.
+If possible, ask somebody else to check the same product simultaneously.
+Make sure you're comparing identical package sizes, promotional eligibility, store locations and fulfillment methods.
+A discrepancy doesn't automatically establish surveillance pricing. There are numerous legitimate reasons prices can differ.
+But a controlled comparison gives you considerably more information than checking your own screen repeatedly.
+Next, compare the total transaction.
+A retailer offering cheaper groceries may have more expensive delivery charges. A promotion may require a subscription. A discount might disappear when you reach the final checkout page.
+Compare what actually leaves your bank account.
+Not the headline price that encouraged you to begin shopping.
+If you use loyalty programs, consider whether the benefits justify the information you provide.
+A loyalty card might genuinely save you money. There is no reason to abandon those savings automatically.
+But you don't necessarily need to use the retailer's app for every interaction.
+Review its privacy settings. Disable unnecessary location permissions. Decline optional tracking where possible.
+Private browsing and clearing cookies can reduce some forms of browser-based tracking, but they won't prevent identification through a logged-in account, delivery address or other information you provide.
+Nor is there reliable evidence that simply using a VPN will guarantee cheaper groceries or flights.
+Be particularly skeptical of anyone promising a universal technological trick for beating personalized pricing.
+The companies operating these systems may be using multiple sources of information.
+And if you decide to close a loyalty account, consider asking the company exactly what information will remain afterwards.
+In Canada, applicable privacy laws provide rights to request access to personal information and obtain information about how it has been used.
+Request deletion of associated login accounts where appropriate, rather than assuming closing the loyalty membership removes every related record.
+If you're dissatisfied with the response, you may be able to escalate the matter to the relevant privacy commissioner.
+Now, for Canadians shopping in physical supermarkets, there is another surprisingly useful protection.
+The Scanner Price Accuracy Code.
+At participating retailers, if an eligible product scans at a price higher than the displayed price, you may be entitled to receive the first affected item free if its correct price is ten dollars or less.
+For more expensive items, you may be entitled to ten dollars off the correct price.
+There are conditions and exclusions, and the national code is voluntary.
+Quebec has a separate mandatory policy for covered retailers, with a fifteen-dollar threshold.
+That means an ordinary pricing discrepancy can sometimes entitle you to considerably more than the difference between the two prices.
+Photograph the shelf label when necessary. Keep your receipt. Check discrepancies before leaving the store.
+And when comparing groceries, pay attention to the price per hundred grams or per litre.
+A prominently advertised discount is considerably less impressive if a differently sized package offers a lower unit price.
+None of these measures guarantees the lowest possible price.
+But each helps reduce the informational disadvantage under which modern consumers increasingly operate.
+The unfortunate part is how much work is involved.
+Checking applications. Comparing accounts. Reviewing subscriptions. Adjusting permissions. Photographing price tags. Auditing receipts.
+Shopping for groceries was supposed to become more convenient.
+Instead, obtaining a reasonably transparent price can require the investigative abilities of a moderately competent forensic accountant.
+# CH11 The end of the price tag
+For much of the history of modern retail, a publicly displayed price served an important purpose.
+It gave customers a common reference point.
+You might think something was too expensive.
+Your neighbour might disagree.
+But at least both of you could have that disagreement about the same number.
+The growing sophistication of pricing technology does not necessarily mean that every supermarket intends to charge every customer a different amount.
+Electronic shelf labels can improve accuracy.
+Loyalty programs can deliver meaningful savings.
+Algorithms can help reduce waste, manage inventory and respond to changing supply conditions.
+The question is who ultimately benefits from those improvements.
+If a retailer reduces the cost of administering prices, do customers receive lower prices?
+If a company acquires better information about its inventory, does it use that information to reduce waste?
+If it acquires better information about its customers, does it use that information to serve them more effectively?
+Or does the principal commercial value of that information come from understanding how much more they might be willing to spend?
+The Instacart experiment demonstrated that customers could be exposed to different prices without realizing an experiment was taking place.
+The subsequent public response demonstrated that those practices could be changed once consumers understood what was happening.
+And that is perhaps the most important lesson.
+Transparency isn't merely a desirable feature of a competitive marketplace.
+It is one of the conditions necessary for customers to participate meaningfully in it.
+Because you cannot reject a pricing practice you don't know exists.
+You cannot challenge a discrepancy you cannot see.
+And you cannot make an informed choice between competing prices when the companies presenting those prices understand considerably more about you than you understand about them.
+The next time you walk into a supermarket, consider how much information the retailer may possess.
+Years of transactions. The products customers substitute when prices rise. The discounts that bring them back. The price increases they tolerate.
+Then consider how much information the average shopper possesses.
+A little number on a shelf.
+Technology was supposed to give consumers more information, more choice and greater control over what they spend.
+Instead, some of its most sophisticated applications are designed to help businesses understand the limits of that spending.
+And perhaps the most consequential change to the modern price tag isn't that the number on it keeps getting bigger.
+It's that you may no longer know whether the number you're looking at is the same one everybody else sees.
