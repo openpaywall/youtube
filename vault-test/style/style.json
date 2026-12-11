@@ -1,0 +1,11 @@
+{
+ "slug": "cinematic-3d-doc",
+ "en": "Cinematic 3D Documentary",
+ "cn": "电影级三维纪录片",
+ "based_on": "teardown",
+ "borrows": ["glass-product", "brick-toy", "tilt-shift", "white-model", "map-explainer"],
+ "library_version": "439b98a",
+ "created": "2026-12-11",
+ "line": "Investigative documentary in physically lit 3D at true scale: real lenses, PBR materials, exploded views, cutaways and macro finds, rendered by Blender or three.js from one shared scene spec and graded once.",
+ "line_cn": "真实比例、物理光照的调查纪录片三维：真实镜头、PBR 材质、爆炸图、剖切与微距发现，由 Blender 或 three.js 从同一份场景描述渲染，统一调色。"
+}

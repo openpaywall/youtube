@@ -1,0 +1,11 @@
+s4 three final ssaa2 mb6 (warm-up fixed)	227.59	273	46.2
+s4 three ssaa1 mb6	58.39	273	15.7
+s4 three ssaa2 mb1	42.53	273	47.5
+s4 cycles 32spp frame 58 (consecutive)	162.97	3127
+s4 cycles 32spp frame 59	155.57	3137
+s4 cycles 32spp frame 60	154.69	3138
+s4 cycles 32spp frame 61	151.79	3139
+s4 cycles 16spp frame 58	79.97	3125
+s4 cycles 16spp frame 59	83.22	3135
+s4 cycles 16spp frame 60	84.14	3139
+s4 cycles 16spp frame 61	85.66	3139

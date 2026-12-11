@@ -1,0 +1,19 @@
+{
+  "_doc": "Wanted assets. fetch.py downloads each into <source>/<id>/ and records URL, licence and authors in lock.json and LICENSES.md. Add rows, re-run; existing folders are skipped.",
+  "polyhaven": {
+    "hdri": {"overcast_soil_puresky": "4k", "empty_warehouse_01": "2k", "kloofendal_overcast_puresky": "2k"},
+    "texture": {"plywood": "2k", "rough_linen": "2k", "hangar_concrete_floor": "2k", "smooth_concrete_floor": "2k"},
+    "model": {"security_camera_02": "1k", "security_light": "1k", "steel_frame_shelves_02": "1k", "hand_truck": "1k",
+              "mounted_fluorescent_lights": "1k", "modular_airduct_rectangular_01": "1k", "korean_fire_extinguisher_01": "1k",
+              "fire_alarm": "1k", "exterior_aircon_unit": "1k", "rollershutter_door": "1k", "shrub_02": "1k", "shrub_04": "1k",
+              "fancy_picture_frame_01": "2k", "utility_box_01": "1k", "concrete_road_barrier": "1k", "industrial_storage_cart": "1k",
+              "cardboard_box_01": "1k", "power_box_01": "1k"}
+  },
+  "ambientcg": {"Concrete031": "2K", "Concrete034": "2K", "Concrete030": "2K", "Asphalt031": "2K", "Gravel043": "2K",
+                "Wood088": "2K", "Wood087": "2K", "Styrofoam004": "2K", "Fabric030": "2K", "Metal034": "2K", "Metal029": "2K"},
+  "makehuman": {"makehuman_system_assets": "https://files2.makehumancommunity.org/asset_packs/makehuman_system_assets/makehuman_system_assets_cc0.zip",
+                "shirts01": "https://files2.makehumancommunity.org/asset_packs/shirts01/shirts01_cc0.zip",
+                "pants01": "https://files2.makehumancommunity.org/asset_packs/pants01/pants01_cc0.zip",
+                "shoes01": "https://files2.makehumancommunity.org/asset_packs/shoes01/shoes01_cc0.zip"},
+  "blender_ext": {"mpfb": "https://extensions.blender.org/add-ons/mpfb/"}
+}
