@@ -7,7 +7,8 @@ Films made with Lemo-Opuscar, drawn entirely in code.
 | **Bark Rothko: Modern Art's Second Movement** (Instagram Reel, 1:17, 1080×1920, 24 fps) | [`bark-rothko/BarkRothko_Reel_1080x1920.mp4`](bark-rothko/BarkRothko_Reel_1080x1920.mp4) | captions `.srt`, separate narration / music / effects stems, full source |
 | **ENSH\*TTIFICATION: The Enshittification of Forbes**, Act I of IX (3:46, 1920×1080, 24 fps) | [`forbes/act1/Forbes_Act1_1080p.mp4`](forbes/act1/Forbes_Act1_1080p.mp4) | for approval; stems; `forbes/source/FACTS.md` lists every source |
 | **ENSH\*TTIFICATION: The Enshittification of Forbes**, first minute in Stick-figure Explainer (0:57, 1920×1080, 60 fps) | [`forbes/stick-1min/Forbes_Stick_1min_1080p60.mp4`](forbes/stick-1min/Forbes_Stick_1min_1080p60.mp4) | restyle test; stems and source |
-| **ENSH\*TTIFICATION: The Death of the Price Tag** (17:35, 1920×1080, 30 fps) | [`price-tag/Price_Tag_1080p30.mp4`](price-tag/Price_Tag_1080p30.mp4) (364 MB, Git LFS) | −14 LUFS, no burned subtitles; stems (FLAC), treatment, credits and full source in `price-tag/` |
+| **The Death of the Price Tag: How Stores Learned to Charge You More** — v2, recut for retention (10:03, 1920×1080, 30 fps) | [`price-tag/Price_Tag_v2_1080p30.mp4`](price-tag/Price_Tag_v2_1080p30.mp4) (205 MB, Git LFS) | −14 LUFS, no burned subtitles; new hook, story-driven aisle visuals; v2 stems in `price-tag/stems/v2`, source in `price-tag/source/v2` |
+| **ENSH\*TTIFICATION: The Death of the Price Tag** — v1 (17:35, 1920×1080, 30 fps) | [`price-tag/Price_Tag_1080p30.mp4`](price-tag/Price_Tag_1080p30.mp4) (364 MB, Git LFS) | −14 LUFS, no burned subtitles; stems (FLAC), treatment, credits and full source in `price-tag/` |
 
 To download a video: open its file on GitHub and press the download (⤓) button, or use **Code → Download ZIP** for everything.
 

@@ -1,0 +1,1182 @@
+[
+ {
+  "id": "n01_01",
+  "ch": 1,
+  "sub": "Same app. Same store. Same box of corn flakes.",
+  "text": "Same app. Same store. Same box of corn flakes.",
+  "voice": "bf_emma",
+  "lang": "en-gb",
+  "speed": 1.18,
+  "asr": "Same app. Same store. Same box of corn flakes."
+ },
+ {
+  "id": "n01_02",
+  "ch": 1,
+  "sub": "$2.99.",
+  "text": "Two ninety-nine.",
+  "voice": "bf_emma",
+  "lang": "en-gb",
+  "speed": 1.18,
+  "asr": "Two ninety-nine."
+ },
+ {
+  "id": "n01_03",
+  "ch": 1,
+  "sub": "$3.49.",
+  "text": "Three forty-nine.",
+  "voice": "bf_emma",
+  "lang": "en-gb",
+  "speed": 1.18,
+  "asr": "Three forty-nine."
+ },
+ {
+  "id": "n01_04",
+  "ch": 1,
+  "sub": "$3.69.",
+  "text": "Three sixty-nine.",
+  "voice": "bf_emma",
+  "lang": "en-gb",
+  "speed": 1.18,
+  "asr": "Three sixty-nine."
+ },
+ {
+  "id": "n01_05",
+  "ch": 1,
+  "sub": "Three shoppers. Three different prices. And not one of them could tell.",
+  "text": "Three shoppers. Three different prices. And not one of them could tell.",
+  "voice": "bf_emma",
+  "lang": "en-gb",
+  "speed": 1.18,
+  "asr": "Three shoppers. Three different prices. And not one of them could tell."
+ },
+ {
+  "id": "n01_06",
+  "ch": 1,
+  "sub": "In Canadian supermarkets, the paper price tag is being replaced by a screen that can update itself.",
+  "text": "In Canadian supermarkets, the paper price tag is being replaced by a screen that can update itself.",
+  "voice": "bf_emma",
+  "lang": "en-gb",
+  "speed": 1.18,
+  "asr": "In Canadian supermarkets, the paper price tag is being replaced by a screen that can update itself."
+ },
+ {
+  "id": "n01_07",
+  "ch": 1,
+  "sub": "And your loyalty card knows what you buy, when you buy it, and what you've paid before.",
+  "text": "And your loyalty card knows what you buy, when you buy it, and what you've paid before.",
+  "voice": "bf_emma",
+  "lang": "en-gb",
+  "speed": 1.18,
+  "asr": "And your loyalty card knows what you buy, when you buy it, and what you've paid before."
+ },
+ {
+  "id": "n01_08",
+  "ch": 1,
+  "sub": "In the next ten minutes: who's been testing your prices, what they know about you, and three things you can do about it.",
+  "text": "In the next ten minutes: who's been testing your prices, what they know about you, and three things you can do about it.",
+  "voice": "bf_emma",
+  "lang": "en-gb",
+  "speed": 1.18,
+  "asr": "In the next ten minutes: who's been testing your prices, what they know about you, and three things you can do about it."
+ },
+ {
+  "id": "n01_09",
+  "ch": 1,
+  "sub": "Because once every shopper sees a different number, nobody can tell when they're paying too much.",
+  "text": "Because once every shopper sees a different number, nobody can tell when they're paying too much.",
+  "voice": "bf_emma",
+  "lang": "en-gb",
+  "speed": 1.18,
+  "asr": "Because once every shopper sees a different number, nobody can tell when they're paying too much."
+ },
+ {
+  "id": "c01_06",
+  "ch": 2,
+  "sub": "In September 2025, researchers ran live tests with 437 shoppers, at stores in four American cities.",
+  "text": "In September twenty twenty-five, researchers ran live tests with four hundred and thirty-seven shoppers, at stores in four American cities.",
+  "voice": "bf_emma",
+  "lang": "en-gb",
+  "speed": 1.18,
+  "asr": "In September twenty twenty-five, researchers ran live tests with four hundred and thirty-seven shoppers, at stores in four American cities."
+ },
+ {
+  "id": "c01_07",
+  "ch": 2,
+  "sub": "They asked volunteers to open Instacart, select designated grocery stores and add identical products to their carts.",
+  "text": "They asked volunteers to open Instacart, select designated grocery stores and add identical products to their carts.",
+  "voice": "bf_emma",
+  "lang": "en-gb",
+  "speed": 1.18,
+  "asr": "They asked volunteers to open Instacart, select designated grocery stores and add identical products to their carts."
+ },
+ {
+  "id": "c01_08",
+  "ch": 2,
+  "sub": "At a Safeway in Washington, D.C., that box of corn flakes was offered at three different prices. The most expensive was twenty-three percent higher than the cheapest.",
+  "text": "At a Safeway in Washington, D C, that box of corn flakes was offered at three different prices. The most expensive was twenty-three percent higher than the cheapest.",
+  "voice": "bf_emma",
+  "lang": "en-gb",
+  "speed": 1.18,
+  "asr": "At a Safeway in Washington, D C, that box of corn flakes was offered at three different prices. The most expensive was twenty-three percent higher than the cheapest."
+ },
+ {
+  "id": "c01_09",
+  "ch": 2,
+  "sub": "At a Safeway in Seattle, an identical basket of groceries came to three different totals.",
+  "text": "At a Safeway in Seattle, an identical basket of groceries came to three different totals.",
+  "voice": "bf_emma",
+  "lang": "en-gb",
+  "speed": 1.18,
+  "asr": "At a Safeway in Seattle, an identical basket of groceries came to three different totals."
+ },
+ {
+  "id": "c01_10",
+  "ch": 2,
+  "sub": "The cheapest, $114.34.",
+  "text": "The cheapest, one hundred and fourteen dollars and thirty-four cents.",
+  "voice": "bf_emma",
+  "lang": "en-gb",
+  "speed": 1.18,
+  "asr": "The cheapest, one hundred and fourteen dollars and thirty-four cents."
+ },
+ {
+  "id": "c01_11",
+  "ch": 2,
+  "sub": "The most expensive, $123.93.",
+  "text": "The most expensive, one hundred and twenty-three dollars and ninety-three cents.",
+  "voice": "bf_emma",
+  "lang": "en-gb",
+  "speed": 1.18,
+  "asr": "The most expensive, one hundred and twenty-three dollars and ninety-three cents."
+ },
+ {
+  "id": "c01_12",
+  "ch": 2,
+  "sub": "A difference of nearly ten dollars for precisely the same things.",
+  "text": "A difference of nearly ten dollars for precisely the same things.",
+  "voice": "bf_emma",
+  "lang": "en-gb",
+  "speed": 1.18,
+  "asr": "A difference of nearly ten dollars for precisely the same things."
+ },
+ {
+  "id": "n02_01",
+  "ch": 2,
+  "sub": "So who set those prices?",
+  "text": "So who set those prices?",
+  "voice": "bf_emma",
+  "lang": "en-gb",
+  "speed": 1.18,
+  "asr": "So who set those prices?"
+ },
+ {
+  "id": "c02_07",
+  "ch": 2,
+  "sub": "Instacart offered retailers exactly this kind of testing through its Eversight pricing platform.",
+  "text": "Instacart offered retailers exactly this kind of testing through its Eversight pricing platform.",
+  "voice": "bf_emma",
+  "lang": "en-gb",
+  "speed": 1.18,
+  "asr": "Instacart offered retailers exactly this kind of testing through its Eversight pricing platform."
+ },
+ {
+  "id": "n02_02",
+  "ch": 2,
+  "sub": "Show different shoppers different prices, at the same moment, and watch who still buys.",
+  "text": "Show different shoppers different prices, at the same moment, and watch who still buys.",
+  "voice": "bf_emma",
+  "lang": "en-gb",
+  "speed": 1.18,
+  "asr": "Show different shoppers different prices, at the same moment, and watch who still buys."
+ },
+ {
+  "id": "c02_08",
+  "ch": 2,
+  "sub": "Its own materials stated that shoppers were not aware they were in an experiment. That sentence has since been removed.",
+  "text": "Its own materials stated that shoppers were not aware they were in an experiment. That sentence has since been removed.",
+  "voice": "bf_emma",
+  "lang": "en-gb",
+  "speed": 1.18,
+  "asr": "Its own materials stated that shoppers were not aware they were in an experiment. That sentence has since been removed."
+ },
+ {
+  "id": "c02_10",
+  "ch": 2,
+  "sub": "You aren't simply purchasing groceries.",
+  "text": "You aren't simply purchasing groceries.",
+  "voice": "bf_emma",
+  "lang": "en-gb",
+  "speed": 1.18,
+  "asr": "You aren't simply purchasing groceries."
+ },
+ {
+  "id": "c02_11",
+  "ch": 2,
+  "sub": "You're helping determine how much groceries could cost.",
+  "text": "You're helping determine how much groceries could cost.",
+  "voice": "bf_emma",
+  "lang": "en-gb",
+  "speed": 1.18,
+  "asr": "You're helping determine how much groceries could cost."
+ },
+ {
+  "id": "c02_13",
+  "ch": 2,
+  "sub": "Instacart says its tests were not based on personal data, demographics or individual shopping behaviour.",
+  "text": "Instacart says its tests were not based on personal data, demographics or individual shopping behaviour.",
+  "voice": "bf_emma",
+  "lang": "en-gb",
+  "speed": 1.18,
+  "asr": "Instacart says its tests were not based on personal data, demographics or individual shopping behaviour."
+ },
+ {
+  "id": "c02_17",
+  "ch": 2,
+  "sub": "On December 22, 2025, less than two weeks after the investigation was published, Instacart ended item-price testing across its platform.",
+  "text": "On December twenty-second, twenty twenty-five, less than two weeks after the investigation was published, Instacart ended item-price testing across its platform.",
+  "voice": "bf_emma",
+  "lang": "en-gb",
+  "speed": 1.18,
+  "asr": "On December twenty-second, twenty twenty-five, less than two weeks after the investigation was published, Instacart ended item-price testing across its platform."
+ },
+ {
+  "id": "c02_18",
+  "ch": 2,
+  "sub": "But that wasn't the only problem Instacart had been dealing with that week.",
+  "text": "But that wasn't the only problem Instacart had been dealing with that week.",
+  "voice": "bf_emma",
+  "lang": "en-gb",
+  "speed": 1.18,
+  "asr": "But that wasn't the only problem Instacart had been dealing with that week."
+ },
+ {
+  "id": "c03_01",
+  "ch": 3,
+  "sub": "Four days earlier, the United States Federal Trade Commission announced a sixty-million-dollar settlement with Instacart.",
+  "text": "Four days earlier, the United States Federal Trade Commission announced a sixty-million-dollar settlement with Instacart.",
+  "voice": "bf_emma",
+  "lang": "en-gb",
+  "speed": 1.18,
+  "asr": "Four days earlier, the United States Federal Trade Commission announced a sixty-million-dollar settlement with Instacart."
+ },
+ {
+  "id": "c03_03",
+  "ch": 3,
+  "sub": "The FTC alleged that Instacart advertised free delivery while still charging other mandatory fees.",
+  "text": "The FTC alleged that Instacart advertised free delivery while still charging other mandatory fees.",
+  "voice": "bf_emma",
+  "lang": "en-gb",
+  "speed": 1.18,
+  "asr": "The FTC alleged that Instacart advertised free delivery while still charging other mandatory fees."
+ },
+ {
+  "id": "c03_06",
+  "ch": 3,
+  "sub": "Instacart denied wrongdoing. The settlement provides consumer refunds and requires changes to the practices the FTC challenged.",
+  "text": "Instacart denied wrongdoing. The settlement provides consumer refunds and requires changes to the practices the FTC challenged.",
+  "voice": "bf_emma",
+  "lang": "en-gb",
+  "speed": 1.18,
+  "asr": "Instacart denied wrongdoing. The settlement provides consumer refunds and requires changes to the practices the FTC challenged."
+ },
+ {
+  "id": "c03_09",
+  "ch": 3,
+  "sub": "The price that attracts you and the amount you ultimately spend have become two different things.",
+  "text": "The price that attracts you and the amount you ultimately spend have become two different things.",
+  "voice": "bf_emma",
+  "lang": "en-gb",
+  "speed": 1.18,
+  "asr": "The price that attracts you and the amount you ultimately spend have become two different things."
+ },
+ {
+  "id": "n03_01",
+  "ch": 3,
+  "sub": "This series is about why everything got worse. If you want the next one, subscribe.",
+  "text": "This series is about why everything got worse. If you want the next one, subscribe.",
+  "voice": "bf_emma",
+  "lang": "en-gb",
+  "speed": 1.18,
+  "asr": "This series is about why everything got worse. If you want the next one, subscribe."
+ },
+ {
+  "id": "n03_02",
+  "ch": 3,
+  "sub": "Because if you shop in Canada, this next part is about you.",
+  "text": "Because if you shop in Canada, this next part is about you.",
+  "voice": "bf_emma",
+  "lang": "en-gb",
+  "speed": 1.18,
+  "asr": "Because if you shop in Canada, this next part is about you."
+ },
+ {
+  "id": "c04_01",
+  "ch": 4,
+  "sub": "In Canada, more than seventeen million people belong to Loblaw's PC Optimum loyalty program.",
+  "text": "In Canada, more than seventeen million people belong to Loblaw's P C Optimum loyalty program.",
+  "voice": "bf_emma",
+  "lang": "en-gb",
+  "speed": 1.18,
+  "asr": "In Canada, more than seventeen million people belong to Loblaw's P C Optimum loyalty program."
+ },
+ {
+  "id": "n04_01",
+  "ch": 4,
+  "sub": "The savings are real. So is the other half of the deal.",
+  "text": "The savings are real. So is the other half of the deal.",
+  "voice": "bf_emma",
+  "lang": "en-gb",
+  "speed": 1.18,
+  "asr": "The savings are real. So is the other half of the deal."
+ },
+ {
+  "id": "c04_05",
+  "ch": 4,
+  "sub": "Years of receipts can show whether you buy premium brands or cheaper alternatives, how often you shop, how often you respond to discounts, and whether you keep buying after prices rise.",
+  "text": "Years of receipts can show whether you buy premium brands or cheaper alternatives, how often you shop, how often you respond to discounts, and whether you keep buying after prices rise.",
+  "voice": "bf_emma",
+  "lang": "en-gb",
+  "speed": 1.12,
+  "asr": "Years of receipts can show whether you buy premium brands or cheaper alternatives, how often you shop, how often you respond to discounts, and whether you keep buying after prices rise."
+ },
+ {
+  "id": "c04_06",
+  "ch": 4,
+  "sub": "These are the kinds of inferences transaction histories can support, not claims about profiles Loblaw is known to maintain.",
+  "text": "These are the kinds of inferences transaction histories can support, not claims about profiles Loblaw is known to maintain.",
+  "voice": "bf_emma",
+  "lang": "en-gb",
+  "speed": 1.18,
+  "asr": "These are the kinds of inferences transaction histories can support, not claims about profiles Loblaw is known to maintain."
+ },
+ {
+  "id": "c04_08",
+  "ch": 4,
+  "sub": "So what happens when a customer wants out?",
+  "text": "So what happens when a customer wants out?",
+  "voice": "bf_emma",
+  "lang": "en-gb",
+  "speed": 1.18,
+  "asr": "So what happens when a customer wants out?"
+ },
+ {
+  "id": "c04_09",
+  "ch": 4,
+  "sub": "During the 2024 boycott of Loblaw, some Canadians decided to delete their PC Optimum accounts.",
+  "text": "During the twenty twenty-four boycott of Loblaw, some Canadians decided to delete their P C Optimum accounts.",
+  "voice": "bf_emma",
+  "lang": "en-gb",
+  "speed": 1.18,
+  "asr": "During the twenty twenty-four boycott of Loblaw, some Canadians decided to delete their P C Optimum accounts."
+ },
+ {
+  "id": "c04_10",
+  "ch": 4,
+  "sub": "On March 5, 2026, the Office of the Privacy Commissioner of Canada published its findings on their complaints.",
+  "text": "On March fifth, twenty twenty-six, the Office of the Privacy Commissioner of Canada published its findings on their complaints.",
+  "voice": "bf_emma",
+  "lang": "en-gb",
+  "speed": 1.18,
+  "asr": "On March fifth, twenty twenty-six, the Office of the Privacy Commissioner of Canada published its findings on their complaints."
+ },
+ {
+  "id": "c04_12",
+  "ch": 4,
+  "sub": "And after an account was closed, Loblaw removed identifying details such as names and email addresses, but kept historical records, including purchase transactions.",
+  "text": "And after an account was closed, Loblaw removed identifying details such as names and email addresses, but kept historical records, including purchase transactions.",
+  "voice": "bf_emma",
+  "lang": "en-gb",
+  "speed": 1.12,
+  "asr": "And after an account was closed, Loblaw removed identifying details such as names and email addresses, but kept historical records, including purchase transactions."
+ },
+ {
+  "id": "c04_13",
+  "ch": 4,
+  "sub": "Loblaw maintained the retained information was anonymized.",
+  "text": "Loblaw maintained the retained information was anonymized.",
+  "voice": "bf_emma",
+  "lang": "en-gb",
+  "speed": 1.18,
+  "asr": "Loblaw maintained the retained information was anonymized."
+ },
+ {
+  "id": "c04_14",
+  "ch": 4,
+  "sub": "The Commissioner concluded Loblaw had not demonstrated that people could not be reidentified.",
+  "text": "The Commissioner concluded Loblaw had not demonstrated that people could not be reidentified.",
+  "voice": "bf_emma",
+  "lang": "en-gb",
+  "speed": 1.18,
+  "asr": "The Commissioner concluded Loblaw had not demonstrated that people could not be reidentified."
+ },
+ {
+  "id": "c04_16",
+  "ch": 4,
+  "sub": "You close the loyalty account. The record of your shopping may remain.",
+  "text": "You close the loyalty account. The record of your shopping may remain.",
+  "voice": "bf_emma",
+  "lang": "en-gb",
+  "speed": 1.18,
+  "asr": "You close the loyalty account. The record of your shopping may remain."
+ },
+ {
+  "id": "c04_17",
+  "ch": 4,
+  "sub": "Loblaw disagreed with the finding, but agreed to an independent third-party assessment.",
+  "text": "Loblaw disagreed with the finding, but agreed to an independent third-party assessment.",
+  "voice": "bf_emma",
+  "lang": "en-gb",
+  "speed": 1.18,
+  "asr": "Loblaw disagreed with the finding, but agreed to an independent third-party assessment."
+ },
+ {
+  "id": "c04_18",
+  "ch": 4,
+  "sub": "This is not evidence that Loblaw uses those records to raise anyone's prices. It is evidence that giving data away is easier than finding out what happens to it.",
+  "text": "This is not evidence that Loblaw uses those records to raise anyone's prices. It is evidence that giving data away is easier than finding out what happens to it.",
+  "voice": "bf_emma",
+  "lang": "en-gb",
+  "speed": 1.18,
+  "asr": "This is not evidence that Loblaw uses those records to raise anyone's prices. It is evidence that giving data away is easier than finding out what happens to it."
+ },
+ {
+  "id": "n04_02",
+  "ch": 4,
+  "sub": "And that data now sits next to a price tag that can change itself.",
+  "text": "And that data now sits next to a price tag that can change itself.",
+  "voice": "bf_emma",
+  "lang": "en-gb",
+  "speed": 1.18,
+  "asr": "And that data now sits next to a price tag that can change itself."
+ },
+ {
+  "id": "c05_01",
+  "ch": 5,
+  "sub": "Inside Canadian supermarkets, the little paper price tags are disappearing.",
+  "text": "Inside Canadian supermarkets, the little paper price tags are disappearing.",
+  "voice": "bf_emma",
+  "lang": "en-gb",
+  "speed": 1.18,
+  "asr": "Inside Canadian supermarkets, the little paper price tags are disappearing."
+ },
+ {
+  "id": "c05_02",
+  "ch": 5,
+  "sub": "In their place: electronic shelf labels.",
+  "text": "In their place: electronic shelf labels.",
+  "voice": "bf_emma",
+  "lang": "en-gb",
+  "speed": 1.18,
+  "asr": "In their place: electronic shelf labels."
+ },
+ {
+  "id": "c05_03",
+  "ch": 5,
+  "sub": "Loblaw's 2026 Annual Information Form says they have been introduced in over 1,099 of its grocery stores.",
+  "text": "Loblaw's twenty twenty-six Annual Information Form says they have been introduced in over one thousand and ninety-nine of its grocery stores.",
+  "voice": "bf_emma",
+  "lang": "en-gb",
+  "speed": 1.18,
+  "asr": "Loblaw's twenty twenty-six Annual Information Form says they have been introduced in over one thousand and ninety-nine of its grocery stores."
+ },
+ {
+  "id": "c05_04",
+  "ch": 5,
+  "sub": "No more walking the aisles replacing paper tags. Shelf prices synchronized with the checkout. And the old system did need improving.",
+  "text": "No more walking the aisles replacing paper tags. Shelf prices synchronized with the checkout. And the old system did need improving.",
+  "voice": "bf_emma",
+  "lang": "en-gb",
+  "speed": 1.18,
+  "asr": "No more walking the aisles replacing paper tags. Shelf prices synchronized with the checkout. And the old system did need improving."
+ },
+ {
+  "id": "c05_09",
+  "ch": 5,
+  "sub": "But once changing a price becomes effortless, the economics of changing it are different.",
+  "text": "But once changing a price becomes effortless, the economics of changing it are different.",
+  "voice": "bf_emma",
+  "lang": "en-gb",
+  "speed": 1.18,
+  "asr": "But once changing a price becomes effortless, the economics of changing it are different."
+ },
+ {
+  "id": "c05_10",
+  "ch": 5,
+  "sub": "The supplier behind Loblaw's rollout describes its system as updating shelf prices automatically, enabling dynamic pricing at the shelf.",
+  "text": "The supplier behind Loblaw's rollout describes its system as updating shelf prices automatically, enabling dynamic pricing at the shelf.",
+  "voice": "bf_emma",
+  "lang": "en-gb",
+  "speed": 1.18,
+  "asr": "The supplier behind Loblaw's rollout describes its system as updating shelf prices automatically, enabling dynamic pricing at the shelf."
+ },
+ {
+  "id": "c05_11",
+  "ch": 5,
+  "sub": "In July 2026, Loblaw stated that it does not and will never use customers' personal data to set prices, on shelf labels, online or otherwise, and that electronic labels exist to improve accuracy and efficiency.",
+  "text": "In July twenty twenty-six, Loblaw stated that it does not and will never use customers' personal data to set prices, on shelf labels, online or otherwise, and that electronic labels exist to improve accuracy and efficiency.",
+  "voice": "bf_emma",
+  "lang": "en-gb",
+  "speed": 1.18,
+  "asr": "In July twenty twenty-six, Loblaw stated that it does not and will never use customers' personal data to set prices, on shelf labels, online or otherwise, and that electronic labels exist to improve accuracy and efficiency."
+ },
+ {
+  "id": "c05_13",
+  "ch": 5,
+  "sub": "A shelf display shows everyone the same price. Individual prices would need something more: an app, a personalized offer, identification at checkout.",
+  "text": "A shelf display shows everyone the same price. Individual prices would need something more: an app, a personalized offer, identification at checkout.",
+  "voice": "bf_emma",
+  "lang": "en-gb",
+  "speed": 1.18,
+  "asr": "A shelf display shows everyone the same price. Individual prices would need something more: an app, a personalized offer, identification at checkout."
+ },
+ {
+  "id": "c05_14",
+  "ch": 5,
+  "sub": "The real issue is that two capabilities are maturing at once.",
+  "text": "The real issue is that two capabilities are maturing at once.",
+  "voice": "bf_emma",
+  "lang": "en-gb",
+  "speed": 1.18,
+  "asr": "The real issue is that two capabilities are maturing at once."
+ },
+ {
+  "id": "c05_15",
+  "ch": 5,
+  "sub": "One tells a retailer how to change prices efficiently.",
+  "text": "One tells a retailer how to change prices efficiently.",
+  "voice": "bf_emma",
+  "lang": "en-gb",
+  "speed": 1.18,
+  "asr": "One tells a retailer how to change prices efficiently."
+ },
+ {
+  "id": "c05_16",
+  "ch": 5,
+  "sub": "The other can help it estimate which prices different customers might tolerate.",
+  "text": "The other can help it estimate which prices different customers might tolerate.",
+  "voice": "bf_emma",
+  "lang": "en-gb",
+  "speed": 1.18,
+  "asr": "The other can help it estimate which prices different customers might tolerate."
+ },
+ {
+  "id": "c05_17",
+  "ch": 5,
+  "sub": "Whether they are ever combined depends on corporate decisions, incentives and regulation. Not on corporate assurances alone.",
+  "text": "Whether they are ever combined depends on corporate decisions, incentives and regulation. Not on corporate assurances alone.",
+  "voice": "bf_emma",
+  "lang": "en-gb",
+  "speed": 1.18,
+  "asr": "Whether they are ever combined depends on corporate decisions, incentives and regulation. Not on corporate assurances alone."
+ },
+ {
+  "id": "n05_01",
+  "ch": 5,
+  "sub": "So far, this is all about what's possible. Now, what happens when a company can actually predict your number?",
+  "text": "So far, this is all about what's possible. Now, what happens when a company can actually predict your number?",
+  "voice": "bf_emma",
+  "lang": "en-gb",
+  "speed": 1.18,
+  "asr": "So far, this is all about what's possible. Now, what happens when a company can actually predict your number?"
+ },
+ {
+  "id": "c07_02",
+  "ch": 6,
+  "sub": "You'd pay three hundred dollars for a winter coat. You find one for two hundred.",
+  "text": "You'd pay three hundred dollars for a winter coat. You find one for two hundred.",
+  "voice": "bf_emma",
+  "lang": "en-gb",
+  "speed": 1.18,
+  "asr": "You'd pay three hundred dollars for a winter coat. You find one for two hundred."
+ },
+ {
+  "id": "c07_03",
+  "ch": 6,
+  "sub": "That hundred-dollar difference is your benefit.",
+  "text": "That hundred-dollar difference is your benefit.",
+  "voice": "bf_emma",
+  "lang": "en-gb",
+  "speed": 1.18,
+  "asr": "That hundred-dollar difference is your benefit."
+ },
+ {
+  "id": "c07_04",
+  "ch": 6,
+  "sub": "To the retailer, it's revenue it could have collected, if it knew your maximum.",
+  "text": "To the retailer, it's revenue it could have collected, if it knew your maximum.",
+  "voice": "bf_emma",
+  "lang": "en-gb",
+  "speed": 1.18,
+  "asr": "To the retailer, it's revenue it could have collected, if it knew your maximum."
+ },
+ {
+  "id": "c07_05",
+  "ch": 6,
+  "sub": "Historically, it didn't.",
+  "text": "Historically, it didn't.",
+  "voice": "bf_emma",
+  "lang": "en-gb",
+  "speed": 1.18,
+  "asr": "Historically, it didn't."
+ },
+ {
+  "id": "c07_07",
+  "ch": 6,
+  "sub": "On January 17, 2025, the FTC published preliminary findings from its study of surveillance pricing intermediaries: firms that sell pricing services to retailers and other businesses.",
+  "text": "On January seventeenth, twenty twenty-five, the FTC published preliminary findings from its study of surveillance pricing intermediaries: firms that sell pricing services to retailers and other businesses.",
+  "voice": "bf_emma",
+  "lang": "en-gb",
+  "speed": 1.18,
+  "asr": "On January seventeenth, twenty twenty-five, the FTC published preliminary findings from its study of surveillance pricing intermediaries: firms that sell pricing services to retailers and other businesses."
+ },
+ {
+  "id": "c07_08",
+  "ch": 6,
+  "sub": "It found that details like a person's precise location or browsing history can be used to target individual consumers with different prices. Tracking extended to mouse movements on a webpage.",
+  "text": "It found that details like a person's precise location or browsing history can be used to target individual consumers with different prices. Tracking extended to mouse movements on a webpage.",
+  "voice": "bf_emma",
+  "lang": "en-gb",
+  "speed": 1.18,
+  "asr": "It found that details like a person's precise location or browsing history can be used to target individual consumers with different prices. Tracking extended to mouse movements on a webpage."
+ },
+ {
+  "id": "c07_09",
+  "ch": 6,
+  "sub": "The intermediaries worked with at least 250 clients.",
+  "text": "The intermediaries worked with at least two hundred and fifty clients.",
+  "voice": "bf_emma",
+  "lang": "en-gb",
+  "speed": 1.18,
+  "asr": "The intermediaries worked with at least two hundred and fifty clients."
+ },
+ {
+  "id": "c07_10",
+  "ch": 6,
+  "sub": "The findings don't show every client using every data source. But the range of information available was extraordinary.",
+  "text": "The findings don't show every client using every data source. But the range of information available was extraordinary.",
+  "voice": "bf_emma",
+  "lang": "en-gb",
+  "speed": 1.18,
+  "asr": "The findings don't show every client using every data source. But the range of information available was extraordinary."
+ },
+ {
+  "id": "c07_11",
+  "ch": 6,
+  "sub": "A customer keeps returning to the same product page. Browsing? Or running out of time? A paper tag can't tell. A digital system may infer it.",
+  "text": "A customer keeps returning to the same product page. Browsing? Or running out of time? A paper tag can't tell. A digital system may infer it.",
+  "voice": "bf_emma",
+  "lang": "en-gb",
+  "speed": 1.18,
+  "asr": "A customer keeps returning to the same product page. Browsing? Or running out of time? A paper tag can't tell. A digital system may infer it."
+ },
+ {
+  "id": "c07_12",
+  "ch": 6,
+  "sub": "And when the goal is willingness to pay, urgency is valuable. The less flexibility you have, the more you could theoretically be charged.",
+  "text": "And when the goal is willingness to pay, urgency is valuable. The less flexibility you have, the more you could theoretically be charged.",
+  "voice": "bf_emma",
+  "lang": "en-gb",
+  "speed": 1.18,
+  "asr": "And when the goal is willingness to pay, urgency is valuable. The less flexibility you have, the more you could theoretically be charged."
+ },
+ {
+  "id": "c07_13",
+  "ch": 6,
+  "sub": "Personalized pricing doesn't always mean higher prices. It can also produce discounts and bring in customers who would otherwise walk away.",
+  "text": "Personalized pricing doesn't always mean higher prices. It can also produce discounts and bring in customers who would otherwise walk away.",
+  "voice": "bf_emma",
+  "lang": "en-gb",
+  "speed": 1.18,
+  "asr": "Personalized pricing doesn't always mean higher prices. It can also produce discounts and bring in customers who would otherwise walk away."
+ },
+ {
+  "id": "c07_15",
+  "ch": 6,
+  "sub": "It begins to resemble a negotiation in which only one side has seen the other side's notes.",
+  "text": "It begins to resemble a negotiation in which only one side has seen the other side's notes.",
+  "voice": "bf_emma",
+  "lang": "en-gb",
+  "speed": 1.18,
+  "asr": "It begins to resemble a negotiation in which only one side has seen the other side's notes."
+ },
+ {
+  "id": "n06_01",
+  "ch": 6,
+  "sub": "And sometimes, the algorithm doesn't need to look at you at all.",
+  "text": "And sometimes, the algorithm doesn't need to look at you at all.",
+  "voice": "bf_emma",
+  "lang": "en-gb",
+  "speed": 1.18,
+  "asr": "And sometimes, the algorithm doesn't need to look at you at all."
+ },
+ {
+  "id": "c08_02",
+  "ch": 7,
+  "sub": "Instead of predicting what one customer will pay, a company can predict how its competitors will respond.",
+  "text": "Instead of predicting what one customer will pay, a company can predict how its competitors will respond.",
+  "voice": "bf_emma",
+  "lang": "en-gb",
+  "speed": 1.18,
+  "asr": "Instead of predicting what one customer will pay, a company can predict how its competitors will respond."
+ },
+ {
+  "id": "c08_03",
+  "ch": 7,
+  "sub": "In its 2023 antitrust lawsuit, the FTC described an Amazon algorithm called Project Nessie.",
+  "text": "In its twenty twenty-three antitrust lawsuit, the FTC described an Amazon algorithm called Project Nessie.",
+  "voice": "bf_emma",
+  "lang": "en-gb",
+  "speed": 1.18,
+  "asr": "In its twenty twenty-three antitrust lawsuit, the FTC described an Amazon algorithm called Project Nessie."
+ },
+ {
+  "id": "c08_04",
+  "ch": 7,
+  "sub": "According to the FTC's allegations, it identified products where competing retailers were likely to follow Amazon's price increases. If they followed, the higher price could stick. If not, it could be adjusted back.",
+  "text": "According to the FTC's allegations, it identified products where competing retailers were likely to follow Amazon's price increases. If they followed, the higher price could stick. If not, it could be adjusted back.",
+  "voice": "bf_emma",
+  "lang": "en-gb",
+  "speed": 1.18,
+  "asr": "According to the FTC's allegations, it identified products where competing retailers were likely to follow Amazon's price increases. If they followed, the higher price could stick. If not, it could be adjusted back."
+ },
+ {
+  "id": "c08_05",
+  "ch": 7,
+  "sub": "The FTC alleged it generated more than one billion dollars in additional profit.",
+  "text": "The FTC alleged it generated more than one billion dollars in additional profit.",
+  "voice": "bf_emma",
+  "lang": "en-gb",
+  "speed": 1.18,
+  "asr": "The FTC alleged it generated more than one billion dollars in additional profit."
+ },
+ {
+  "id": "c08_06",
+  "ch": 7,
+  "sub": "Amazon said the FTC grossly mischaracterized what it called an old pricing tool.",
+  "text": "Amazon said the FTC grossly mischaracterized what it called an old pricing tool.",
+  "voice": "bf_emma",
+  "lang": "en-gb",
+  "speed": 1.18,
+  "asr": "Amazon said the FTC grossly mischaracterized what it called an old pricing tool."
+ },
+ {
+  "id": "c08_07",
+  "ch": 7,
+  "sub": "These are allegations in litigation, not a court finding. And this isn't surveillance pricing.",
+  "text": "These are allegations in litigation, not a court finding. And this isn't surveillance pricing.",
+  "voice": "bf_emma",
+  "lang": "en-gb",
+  "speed": 1.18,
+  "asr": "These are allegations in litigation, not a court finding. And this isn't surveillance pricing."
+ },
+ {
+  "id": "c08_10",
+  "ch": 7,
+  "sub": "It can't tell you whether every offer got more expensive because of how the sellers' systems interact.",
+  "text": "It can't tell you whether every offer got more expensive because of how the sellers' systems interact.",
+  "voice": "bf_emma",
+  "lang": "en-gb",
+  "speed": 1.18,
+  "asr": "It can't tell you whether every offer got more expensive because of how the sellers' systems interact."
+ },
+ {
+  "id": "c09_01",
+  "ch": 8,
+  "sub": "By 2026, regulators were paying attention.",
+  "text": "By twenty twenty-six, regulators were paying attention.",
+  "voice": "bf_emma",
+  "lang": "en-gb",
+  "speed": 1.18,
+  "asr": "By twenty twenty-six, regulators were paying attention."
+ },
+ {
+  "id": "c09_02",
+  "ch": 8,
+  "sub": "On October 28, the FTC ordered nine companies to report how they use personal data to set prices and worker pay.",
+  "text": "On October twenty-eighth, the FTC ordered nine companies to report how they use personal data to set prices and worker pay.",
+  "voice": "bf_emma",
+  "lang": "en-gb",
+  "speed": 1.18,
+  "asr": "On October twenty-eighth, the FTC ordered nine companies to report how they use personal data to set prices and worker pay."
+ },
+ {
+  "id": "c09_03",
+  "ch": 8,
+  "sub": "Delta. United. JetBlue.",
+  "text": "Delta. United. JetBlue.",
+  "voice": "bf_emma",
+  "lang": "en-gb",
+  "speed": 1.18,
+  "asr": "Delta. United. JetBlue."
+ },
+ {
+  "id": "c09_04",
+  "ch": 8,
+  "sub": "Lyft. Uber.",
+  "text": "Lyft. Uber.",
+  "voice": "bf_emma",
+  "lang": "en-gb",
+  "speed": 1.18,
+  "asr": "Lyft. Uber."
+ },
+ {
+  "id": "c09_05",
+  "ch": 8,
+  "sub": "DoorDash. Instacart.",
+  "text": "DoorDash. Instacart.",
+  "voice": "bf_emma",
+  "lang": "en-gb",
+  "speed": 1.18,
+  "asr": "DoorDash. Instacart."
+ },
+ {
+  "id": "c09_06",
+  "ch": 8,
+  "sub": "Target. Walmart.",
+  "text": "Target. Walmart.",
+  "voice": "bf_emma",
+  "lang": "en-gb",
+  "speed": 1.18,
+  "asr": "Target. Walmart."
+ },
+ {
+  "id": "c09_07",
+  "ch": 8,
+  "sub": "The orders are part of a market study. Receiving one does not establish that a company broke the law.",
+  "text": "The orders are part of a market study. Receiving one... does not establish that a company broke the law.",
+  "voice": "bf_emma",
+  "lang": "en-gb",
+  "speed": 1.18,
+  "asr": "The orders are part of a market study. Receiving one... does not establish that a company broke the law."
+ },
+ {
+  "id": "c09_10",
+  "ch": 8,
+  "sub": "In November 2025, New York's Algorithmic Pricing Disclosure Act took effect. Businesses that set prices using your personal data must tell you so.",
+  "text": "In November twenty twenty-five, New York's Algorithmic Pricing Disclosure Act took effect. Businesses that set prices using your personal data must tell you so.",
+  "voice": "bf_emma",
+  "lang": "en-gb",
+  "speed": 1.18,
+  "asr": "In November twenty twenty-five, New York's Algorithmic Pricing Disclosure Act took effect. Businesses that set prices using your personal data must tell you so."
+ },
+ {
+  "id": "c09_11",
+  "ch": 8,
+  "sub": "Disclosure is not a prohibition.",
+  "text": "Disclosure is not a prohibition.",
+  "voice": "bf_emma",
+  "lang": "en-gb",
+  "speed": 1.18,
+  "asr": "Disclosure is not a prohibition."
+ },
+ {
+  "id": "c09_12",
+  "ch": 8,
+  "sub": "Maryland went further. Its Protection From Predatory Pricing Act took effect on October 1, 2026, restricting covered food retailers and delivery providers from certain dynamic and personal-data-based pricing, within its definitions and exceptions.",
+  "text": "Maryland went further. Its Protection From Predatory Pricing Act took effect on October first, twenty twenty-six, restricting covered food retailers and delivery providers from certain dynamic and personal-data-based pricing, within its definitions and exceptions.",
+  "voice": "bf_emma",
+  "lang": "en-gb",
+  "speed": 1.18,
+  "asr": "Maryland went further. Its Protection From Predatory Pricing Act took effect on October first, twenty twenty-six, restricting covered food retailers and delivery providers from certain dynamic and personal-data-based pricing, within its definitions and exceptions."
+ },
+ {
+  "id": "c09_15",
+  "ch": 8,
+  "sub": "In July 2026, Toronto city council voted unanimously to explore municipal measures against surveillance pricing in groceries, including online. A staff report is due in early 2027.",
+  "text": "In July twenty twenty-six, Toronto city council voted unanimously to explore municipal measures against surveillance pricing in groceries, including online. A staff report is due in early twenty twenty-seven.",
+  "voice": "bf_emma",
+  "lang": "en-gb",
+  "speed": 1.18,
+  "asr": "In July twenty twenty-six, Toronto city council voted unanimously to explore municipal measures against surveillance pricing in groceries, including online. A staff report is due in early twenty twenty-seven."
+ },
+ {
+  "id": "c09_16",
+  "ch": 8,
+  "sub": "That is an investigation, not a ban.",
+  "text": "That is an investigation, not a ban.",
+  "voice": "bf_emma",
+  "lang": "en-gb",
+  "speed": 1.18,
+  "asr": "That is an investigation, not a ban."
+ },
+ {
+  "id": "c09_18",
+  "ch": 8,
+  "sub": "Meanwhile, the job of spotting questionable prices falls to the person least equipped to do it.",
+  "text": "Meanwhile, the job of spotting questionable prices falls to the person least equipped to do it.",
+  "voice": "bf_emma",
+  "lang": "en-gb",
+  "speed": 1.18,
+  "asr": "Meanwhile, the job of spotting questionable prices falls to the person least equipped to do it."
+ },
+ {
+  "id": "c09_19",
+  "ch": 8,
+  "sub": "The shopper.",
+  "text": "The shopper.",
+  "voice": "bf_emma",
+  "lang": "en-gb",
+  "speed": 1.18,
+  "asr": "The shopper."
+ },
+ {
+  "id": "n09_01",
+  "ch": 9,
+  "sub": "So here are the three things you can actually do.",
+  "text": "So here are the three things you can actually do.",
+  "voice": "bf_emma",
+  "lang": "en-gb",
+  "speed": 1.18,
+  "asr": "So here are the three things you can actually do."
+ },
+ {
+  "id": "n09_02",
+  "ch": 9,
+  "sub": "One. Run a controlled comparison.",
+  "text": "One. Run a controlled comparison.",
+  "voice": "bf_emma",
+  "lang": "en-gb",
+  "speed": 1.18,
+  "asr": "One. Run a controlled comparison."
+ },
+ {
+  "id": "c10_04",
+  "ch": 9,
+  "sub": "Online, compare the same product, same retailer, same delivery address and method, logged in and as a guest. If you can, have someone else check at the same moment.",
+  "text": "Online, compare the same product, same retailer, same delivery address and method, logged in and as a guest. If you can, have someone else check at the same moment.",
+  "voice": "bf_emma",
+  "lang": "en-gb",
+  "speed": 1.18,
+  "asr": "Online, compare the same product, same retailer, same delivery address and method, logged in and as a guest. If you can, have someone else check at the same moment."
+ },
+ {
+  "id": "c10_05",
+  "ch": 9,
+  "sub": "A difference doesn't prove surveillance pricing; prices differ for many legitimate reasons. But a controlled comparison tells you far more than your own screen.",
+  "text": "A difference doesn't prove surveillance pricing; prices differ for many legitimate reasons. But a controlled comparison tells you far more than your own screen.",
+  "voice": "bf_emma",
+  "lang": "en-gb",
+  "speed": 1.18,
+  "asr": "A difference doesn't prove surveillance pricing; prices differ for many legitimate reasons. But a controlled comparison tells you far more than your own screen."
+ },
+ {
+  "id": "c10_09",
+  "ch": 9,
+  "sub": "Private browsing and clearing cookies reduce some browser tracking, but not identification through your account or delivery address. And there's no reliable evidence that a VPN guarantees cheaper groceries or flights.",
+  "text": "Private browsing and clearing cookies reduce some browser tracking, but not identification through your account or delivery address. And there's no reliable evidence that a VPN guarantees cheaper groceries or flights.",
+  "voice": "bf_emma",
+  "lang": "en-gb",
+  "speed": 1.18,
+  "asr": "Private browsing and clearing cookies reduce some browser tracking, but not identification through your account or delivery address. And there's no reliable evidence that a VPN guarantees cheaper groceries or flights."
+ },
+ {
+  "id": "n09_03",
+  "ch": 9,
+  "sub": "Two. Compare the total, not the price.",
+  "text": "Two. Compare the total, not the price.",
+  "voice": "bf_emma",
+  "lang": "en-gb",
+  "speed": 1.18,
+  "asr": "Two. Compare the total, not the price."
+ },
+ {
+  "id": "c10_07",
+  "ch": 9,
+  "sub": "Cheaper groceries can come with dearer delivery, or a subscription. Compare what leaves your bank account, not the headline price.",
+  "text": "Cheaper groceries can come with dearer delivery, or a subscription. Compare what leaves your bank account, not the headline price.",
+  "voice": "bf_emma",
+  "lang": "en-gb",
+  "speed": 1.18,
+  "asr": "Cheaper groceries can come with dearer delivery, or a subscription. Compare what leaves your bank account, not the headline price."
+ },
+ {
+  "id": "n09_04",
+  "ch": 9,
+  "sub": "Three. In the store, check the shelf.",
+  "text": "Three. In the store, check the shelf.",
+  "voice": "bf_emma",
+  "lang": "en-gb",
+  "speed": 1.18,
+  "asr": "Three. In the store, check the shelf."
+ },
+ {
+  "id": "c10_12",
+  "ch": 9,
+  "sub": "In physical stores, Canadians have a surprisingly useful protection: the Scanner Price Accuracy Code.",
+  "text": "In physical stores, Canadians have a surprisingly useful protection: the Scanner Price Accuracy Code.",
+  "voice": "bf_emma",
+  "lang": "en-gb",
+  "speed": 1.18,
+  "asr": "In physical stores, Canadians have a surprisingly useful protection: the Scanner Price Accuracy Code."
+ },
+ {
+  "id": "c10_13",
+  "ch": 9,
+  "sub": "At participating retailers, if an item scans higher than its displayed price, you may get it free when the correct price is ten dollars or less, or ten dollars off when it's more.",
+  "text": "At participating retailers, if an item scans higher than its displayed price, you may get it free when the correct price is ten dollars or less, or ten dollars off when it's more.",
+  "voice": "bf_emma",
+  "lang": "en-gb",
+  "speed": 1.18,
+  "asr": "At participating retailers, if an item scans higher than its displayed price, you may get it free when the correct price is ten dollars or less, or ten dollars off when it's more."
+ },
+ {
+  "id": "c10_14",
+  "ch": 9,
+  "sub": "The national code is voluntary, with conditions and exclusions. Quebec has its own mandatory policy, with a fifteen-dollar threshold.",
+  "text": "The national code is voluntary, with conditions and exclusions. Quebec has its own mandatory policy, with a fifteen-dollar threshold.",
+  "voice": "bf_emma",
+  "lang": "en-gb",
+  "speed": 1.18,
+  "asr": "The national code is voluntary, with conditions and exclusions. Quebec has its own mandatory policy, with a fifteen-dollar threshold."
+ },
+ {
+  "id": "c10_15",
+  "ch": 9,
+  "sub": "Photograph the shelf label. Keep the receipt. Check before you leave. And compare unit prices, per hundred grams or per litre.",
+  "text": "Photograph the shelf label. Keep the receipt. Check before you leave. And compare unit prices, per hundred grams or per litre.",
+  "voice": "bf_emma",
+  "lang": "en-gb",
+  "speed": 1.18,
+  "asr": "Photograph the shelf label. Keep the receipt. Check before you leave. And compare unit prices, per hundred grams or per litre."
+ },
+ {
+  "id": "c11_01",
+  "ch": 10,
+  "sub": "For most of modern retail, a displayed price did something important.",
+  "text": "For most of modern retail, a displayed price did something important.",
+  "voice": "bf_emma",
+  "lang": "en-gb",
+  "speed": 1.18,
+  "asr": "For most of modern retail, a displayed price did something important."
+ },
+ {
+  "id": "c11_02",
+  "ch": 10,
+  "sub": "It gave everyone a common reference point.",
+  "text": "It gave everyone a common reference point.",
+  "voice": "bf_emma",
+  "lang": "en-gb",
+  "speed": 1.18,
+  "asr": "It gave everyone a common reference point."
+ },
+ {
+  "id": "c11_03",
+  "ch": 10,
+  "sub": "You might think it was too expensive. Your neighbour might disagree.",
+  "text": "You might think it was too expensive. Your neighbour might disagree.",
+  "voice": "bf_emma",
+  "lang": "en-gb",
+  "speed": 1.18,
+  "asr": "You might think it was too expensive. Your neighbour might disagree."
+ },
+ {
+  "id": "c11_04",
+  "ch": 10,
+  "sub": "But you were disagreeing about the same number.",
+  "text": "But you were disagreeing about the same number.",
+  "voice": "bf_emma",
+  "lang": "en-gb",
+  "speed": 1.18,
+  "asr": "But you were disagreeing about the same number."
+ },
+ {
+  "id": "c11_06",
+  "ch": 10,
+  "sub": "Electronic labels can improve accuracy. Loyalty programs deliver real savings. Algorithms can cut waste and manage inventory.",
+  "text": "Electronic labels can improve accuracy. Loyalty programs deliver real savings. Algorithms can cut waste and manage inventory.",
+  "voice": "bf_emma",
+  "lang": "en-gb",
+  "speed": 1.18,
+  "asr": "Electronic labels can improve accuracy. Loyalty programs deliver real savings. Algorithms can cut waste and manage inventory."
+ },
+ {
+  "id": "c11_07",
+  "ch": 10,
+  "sub": "The question is who benefits.",
+  "text": "The question is who benefits.",
+  "voice": "bf_emma",
+  "lang": "en-gb",
+  "speed": 1.18,
+  "asr": "The question is who benefits."
+ },
+ {
+  "id": "c11_08",
+  "ch": 10,
+  "sub": "If a retailer learns more about its customers, does it serve them better? Or learn how much more they'll pay?",
+  "text": "If a retailer learns more about its customers, does it serve them better? Or learn how much more they'll pay?",
+  "voice": "bf_emma",
+  "lang": "en-gb",
+  "speed": 1.18,
+  "asr": "If a retailer learns more about its customers, does it serve them better? Or learn how much more they'll pay?"
+ },
+ {
+  "id": "c11_12",
+  "ch": 10,
+  "sub": "You can't reject a pricing practice you don't know exists.",
+  "text": "You can't reject a pricing practice you don't know exists.",
+  "voice": "bf_emma",
+  "lang": "en-gb",
+  "speed": 1.18,
+  "asr": "You can't reject a pricing practice you don't know exists."
+ },
+ {
+  "id": "c11_13",
+  "ch": 10,
+  "sub": "You can't challenge a discrepancy you can't see.",
+  "text": "You can't challenge a discrepancy you can't see.",
+  "voice": "bf_emma",
+  "lang": "en-gb",
+  "speed": 1.18,
+  "asr": "You can't challenge a discrepancy you can't see."
+ },
+ {
+  "id": "c11_16",
+  "ch": 10,
+  "sub": "A little number on a shelf.",
+  "text": "A little number on a shelf.",
+  "voice": "bf_emma",
+  "lang": "en-gb",
+  "speed": 1.18,
+  "asr": "A little number on a shelf."
+ },
+ {
+  "id": "c11_17",
+  "ch": 10,
+  "sub": "Technology was supposed to give shoppers more information and more control.",
+  "text": "Technology was supposed to give shoppers more information and more control.",
+  "voice": "bf_emma",
+  "lang": "en-gb",
+  "speed": 1.18,
+  "asr": "Technology was supposed to give shoppers more information and more control."
+ },
+ {
+  "id": "c11_18",
+  "ch": 10,
+  "sub": "Some of its most sophisticated uses are designed to find the limits of what we'll spend.",
+  "text": "Some of its most sophisticated uses are designed to find the limits of what we will spend.",
+  "voice": "bf_emma",
+  "lang": "en-gb",
+  "speed": 1.18,
+  "asr": "Some of its most sophisticated uses are designed to find the limits of what we will spend."
+ },
+ {
+  "id": "c11_19",
+  "ch": 10,
+  "sub": "And perhaps the biggest change to the price tag isn't that the number keeps getting bigger.",
+  "text": "And perhaps the biggest change to the price tag isn't that the number keeps getting bigger.",
+  "voice": "bf_emma",
+  "lang": "en-gb",
+  "speed": 1.18,
+  "asr": "And perhaps the biggest change to the price tag isn't that the number keeps getting bigger."
+ },
+ {
+  "id": "c11_20",
+  "ch": 10,
+  "sub": "It's that you may no longer know whether the number you're looking at is the one everybody else sees.",
+  "text": "It's that you may no longer know whether the number you're looking at is the one everybody else sees.",
+  "voice": "bf_emma",
+  "lang": "en-gb",
+  "speed": 1.18,
+  "asr": "It's that you may no longer know whether the number you're looking at is the one everybody else sees."
+ }
+]
