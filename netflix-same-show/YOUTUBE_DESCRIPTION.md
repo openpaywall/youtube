@@ -4,15 +4,15 @@ A brooding detective, a moody coastline, a murdered girl, a secret everyone in t
 
 CHAPTERS
 00:00 Cold open: which show is this?
-01:14 The character factory
-03:08 Everyone has trauma
-04:27 The template
-06:01 Where did everybody go?
-08:23 The death of the working actor
-09:27 The disappearing writers' room
-10:17 Television for people who aren't watching
-11:43 Prestige aesthetics, generic stories
-12:51 The show you can't remember
+01:17 The character factory
+03:20 Everyone has trauma
+04:41 The template
+06:20 Where did everybody go?
+08:52 The death of the working actor
+10:00 The disappearing writers' room
+10:55 Television for people who aren't watching
+12:25 Prestige aesthetics, generic stories
+13:37 The show you can't remember
 
 Show titles appear for criticism and commentary only. Every scene in this video is an original cut-paper illustration. None of it is footage from, or a recreation of, any real production.
 

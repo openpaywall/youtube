@@ -1,6 +1,6 @@
 # Treatment
 
-**Runtime:** 14:01 (the brief asked for 18–22; the cut is shorter to stay tight and quick).
+**Runtime:** 14:53 (the brief asked for 18–22; the cut is shorter to stay tight and quick).
 
 **Voice:** dry, fast and sarcastic, about 166 words a minute. The film opens with a show that could be any of five real ones, then spends nine chapters on why: the stock lead character, trauma as backstory, the template plot, shrinking casts and writers' rooms, residuals, second-screen viewing, prestige looks over generic stories, and finally autoplay.
 
