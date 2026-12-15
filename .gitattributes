@@ -1,3 +1,4 @@
 price-tag/*.mp4 filter=lfs diff=lfs merge=lfs -text
 vault-test/**/*.blend filter=lfs diff=lfs merge=lfs -text
 vault-test/*.mp4 filter=lfs diff=lfs merge=lfs -text
+netflix-same-show/*.mp4 filter=lfs diff=lfs merge=lfs -text
