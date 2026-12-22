@@ -1,0 +1,75 @@
+1
+00:00:00,597 --> 00:00:04,567
+On the ninth of March, 2023,
+customers of Silicon Valley Bank
+
+2
+00:00:04,617 --> 00:00:08,197
+tried to pull out forty-two
+billion dollars. In one day.
+
+3
+00:00:09,114 --> 00:00:10,114
+Mostly from their phones.
+
+4
+00:00:10,976 --> 00:00:15,266
+Founders warned each other in group
+chats. Investors told the startups they'd
+
+5
+00:00:15,316 --> 00:00:18,616
+backed to move their cash.
+Every transfer took a few taps.
+
+6
+00:00:19,251 --> 00:00:22,831
+By the next morning, another hundred
+billion dollars was lined up to leave.
+
+7
+00:00:24,065 --> 00:00:25,965
+That Friday, regulators shut it down.
+
+8
+00:00:26,613 --> 00:00:30,403
+It was the sixteenth-largest
+bank in America. In 2008,
+
+9
+00:00:30,453 --> 00:00:34,363
+it took the crisis thirteen
+months to reach Lehman Brothers.
+
+10
+00:00:34,413 --> 00:00:35,953
+This took about forty-eight hours.
+
+11
+00:00:36,678 --> 00:00:41,528
+A year earlier, a digital dollar called
+TerraUSD, built to always be worth exactly
+
+12
+00:00:41,578 --> 00:00:46,498
+one dollar, broke. Within a week, around
+forty billion dollars of value was gone.
+
+13
+00:00:47,129 --> 00:00:50,279
+The dollar in your banking app.
+The dollar in a crypto wallet.
+
+14
+00:00:50,329 --> 00:00:53,409
+The paper dollar in your pocket.
+They all say the same thing.
+
+15
+00:00:54,202 --> 00:00:55,262
+They are not the same thing.
+
+16
+00:00:56,024 --> 00:00:56,704
+So what is money?
+

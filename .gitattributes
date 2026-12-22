@@ -2,3 +2,4 @@ price-tag/*.mp4 filter=lfs diff=lfs merge=lfs -text
 vault-test/**/*.blend filter=lfs diff=lfs merge=lfs -text
 vault-test/*.mp4 filter=lfs diff=lfs merge=lfs -text
 money-cold-open/*.part* filter=lfs diff=lfs merge=lfs -text
+money-cold-open/**/*.part* filter=lfs diff=lfs merge=lfs -text
