@@ -1,33 +1,33 @@
 1
-00:00:00,600 --> 00:00:02,630
+00:00:00,597 --> 00:00:02,407
 "If everybody comes up
 here and takes their
 
 2
-00:00:02,680 --> 00:00:04,600
+00:00:02,457 --> 00:00:04,177
 own pictures, we don't make any money."
 
 3
-00:00:05,494 --> 00:00:06,334
+00:00:05,508 --> 00:00:06,368
 That's Santa Claus.
 
 4
-00:00:07,229 --> 00:00:11,799
+00:00:07,291 --> 00:00:11,301
 Two days before Christmas, 1999,
 at a shopping mall in Maryland,
 
 5
-00:00:11,849 --> 00:00:14,429
+00:00:11,351 --> 00:00:13,791
 explaining his business model
 to a mother with a camera.
 
 6
-00:00:15,055 --> 00:00:17,685
+00:00:15,165 --> 00:00:17,435
 Sixteen years later, a
 private equity firm bought
 
 7
-00:00:17,735 --> 00:00:19,895
+00:00:17,485 --> 00:00:19,505
 the company that ran
 that photo concession.
 
@@ -88,7 +88,7 @@ that Santa's rule wasn't company policy.
 So I went and looked up the policy today.
 
 20
-00:01:03,951 --> 00:01:09,171
+00:01:04,145 --> 00:01:09,125
 Landover Mall, Maryland. Crystal Hollingsworth had
 brought her daughter, Paris Amber, to see Santa.
 
@@ -326,22 +326,22 @@ You could have a record Christmas at the
 mall and a lousy afternoon in the chair.
 
 71
-00:03:33,509 --> 00:03:37,019
+00:03:33,541 --> 00:03:36,671
 That was the argument under
 the gold tree in Maryland.
 
 72
-00:03:37,069 --> 00:03:40,799
+00:03:36,721 --> 00:03:40,231
 Crystal pointed out that Santa
 brought people into the mall to shop.
 
 73
-00:03:40,849 --> 00:03:44,339
+00:03:40,281 --> 00:03:43,431
 The woman running the concession pointed
 out that she didn't make any money when
 
 74
-00:03:44,389 --> 00:03:45,849
+00:03:43,481 --> 00:03:44,901
 parents took their own pictures.
 
 75
@@ -877,12 +877,12 @@ You can even get a personalized
 video from the North Pole.
 
 187
-00:09:45,986 --> 00:09:48,056
+00:09:45,998 --> 00:09:48,068
 But remember the rule
 that caused a scene in
 
 188
-00:09:48,106 --> 00:09:50,906
+00:09:48,118 --> 00:09:50,678
 Maryland? The one head
 office said went too far?
 
