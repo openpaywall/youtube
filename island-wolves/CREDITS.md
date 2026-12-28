@@ -45,3 +45,27 @@ Every number in the narration was checked against the sources below before voici
 - Narration voiced at 162 wpm (brief asked for 158 wpm "with room for pauses"; pauses kept between beats).
 - Labelled on screen: ILLUSTRATION (redrawn drag-mark photo, prey cropped out), RECONSTRUCTION (wolf on the beach), SCHEMATIC (organ positions, translocation map, hair relationship). Charts are drawn from published summary values only.
 - Coastlines are generalised; the ~1.5 km channel width is stated from the paper, not measured off the drawing.
+
+---
+
+# v2: spotlight-map-flyover cut
+
+Same narration, timings, facts and score as v1. v1's engraving and coloured-pencil look is replaced with a 3D flyover: a dark spotlit chart of Southeast Alaska, sunlit beach scenes, and heavy black-plate type.
+
+## Third-party assets (v2)
+| Asset | Source | Licence |
+|---|---|---|
+| Visual style: spotlight chart, shelf-glow sea shader, gold route tubes, black-plate headlines, callouts (adapted, not copied as a scene) | doorlessai/explainer-video, `styles/spotlight-map-flyover` (© 2026 Crazy Mei) | MIT |
+| Runtime (physical world, motion helpers, capture server) | doorlessai/explainer-video `core/` | MIT |
+| 3D engine | three.js (incl. SVGLoader, BufferGeometryUtils) | MIT |
+| Typeface | Inter / Inter Display | SIL Open Font License 1.1 |
+| Animal silhouettes (extruded into 3D tokens and drawn as 2D marks) | PhyloPic, same artworks as v1 | CC0 1.0 / Public Domain Mark |
+| Coastlines (SE Alaska terrain and shelves, Alaska map) | Natural Earth 1:10m land; terrain relief is procedural, not elevation data | Public domain |
+| Score | Original (as v1); burin foley removed | Original |
+
+## Labels on screen (v2)
+- RECONSTRUCTION: the groove and paw prints on the beach (redrawn from the published description, not the CC BY-NC-ND photo); the otter on the rock; the wolf on the beach.
+- ILLUSTRATION: the washed-up otter; the otter at sea; the last wolf on the beach.
+- HYPOTHESIS: the dotted crossing between island and mainland.
+- SCHEMATIC: GPS fixes (positions drawn, count from the paper), translocation map, organ positions, hair strand, hair/mercury relationship.
+- Terrain heights are exaggerated and procedural; coastlines are real (generalised).
