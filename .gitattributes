@@ -1,3 +1,5 @@
 price-tag/*.mp4 filter=lfs diff=lfs merge=lfs -text
 vault-test/**/*.blend filter=lfs diff=lfs merge=lfs -text
 vault-test/*.mp4 filter=lfs diff=lfs merge=lfs -text
+crocodiles/*.mp4 filter=lfs diff=lfs merge=lfs -text
+crocodiles/*.part* filter=lfs diff=lfs merge=lfs -text

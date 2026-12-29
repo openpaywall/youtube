@@ -1,0 +1,563 @@
+1
+00:00:03,000 --> 00:00:06,480
+Picture a pond full of Nile crocodiles. Nothing is moving.
+
+2
+00:00:07,192 --> 00:00:09,712
+Then, somewhere on the bank, a baby starts to cry.
+
+3
+00:00:10,426 --> 00:00:14,536
+One crocodile swims straight for the sound. It gets close enough to bite,
+
+4
+00:00:14,586 --> 00:00:15,207
+and stops.
+
+5
+00:00:16,375 --> 00:00:19,795
+Just a short distance in front of its nose is a loudspeaker.
+
+6
+00:00:20,788 --> 00:00:26,217
+Now, some of the crocodiles in this experiment actually did try to bite the speaker.
+
+7
+00:00:26,268 --> 00:00:28,687
+Others just hung there in the water, facing it.
+
+8
+00:00:29,658 --> 00:00:33,238
+So which was it? Were they hunting the baby? Or coming to save it?
+
+9
+00:00:34,220 --> 00:00:37,280
+Before you decide, there’s a second loudspeaker you should see.
+
+10
+00:00:38,292 --> 00:00:39,533
+That one was buried underground.
+
+11
+00:00:40,743 --> 00:00:44,802
+Because a crocodile may be listening for something in that cry that you’re not.
+
+12
+00:00:45,469 --> 00:00:50,179
+But first, I want to give you a little listening test. Two babies are crying.
+
+13
+00:00:50,228 --> 00:00:53,609
+One of them has just had a needle. The other wants something from its mother.
+
+14
+00:00:54,820 --> 00:00:56,179
+Which baby sounds more distressed?
+
+15
+00:00:58,125 --> 00:01:02,286
+Imagine the first cry is way up here. Thin, piercing, almost a whistle.
+
+16
+00:01:04,284 --> 00:01:08,625
+The second one sits a little lower. But listen to what happens halfway through it.
+
+17
+00:01:10,644 --> 00:01:12,343
+Hear how the voice starts to break up?
+
+18
+00:01:12,980 --> 00:01:14,021
+Pick one. A or B.
+
+19
+00:01:16,281 --> 00:01:19,621
+Now here’s a piece of information I deliberately left out.
+
+20
+00:01:20,631 --> 00:01:22,290
+Only one of those babies is human.
+
+21
+00:01:23,421 --> 00:01:24,402
+The other is a bonobo.
+
+22
+00:01:25,573 --> 00:01:26,573
+Keep your answer in mind.
+
+23
+00:01:27,292 --> 00:01:31,492
+In the actual experiment, researchers had twenty-four cries to work with.
+
+24
+00:01:33,287 --> 00:01:39,037
+It’s seven in the evening in Agadir, Morocco. The last visitors left CrocoParc an hour
+
+25
+00:01:39,087 --> 00:01:39,427
+ago.
+
+26
+00:01:40,082 --> 00:01:44,772
+For two days, there have been speakers sitting out by the crocodile ponds.
+
+27
+00:01:44,822 --> 00:01:49,563
+Every so often somebody’s come by to check whether the animals are interested in them.
+
+28
+00:01:50,266 --> 00:01:51,605
+So far, pretty much nothing.
+
+29
+00:01:52,715 --> 00:01:56,915
+Then, by remote control, a researcher makes one of those boxes cry.
+
+30
+00:01:58,025 --> 00:02:03,775
+For thirty seconds, the same short recording plays over and over. Somewhere in that pond,
+
+31
+00:02:03,825 --> 00:02:08,805
+a crocodile can give the scientists exactly what they’re looking for without swimming an inch.
+
+32
+00:02:09,578 --> 00:02:12,078
+All it has to do is turn its head toward the sound.
+
+33
+00:02:12,769 --> 00:02:17,378
+The team counts how many turn or move toward the speaker. Then they wait at
+
+34
+00:02:17,429 --> 00:02:22,128
+least ten minutes, longer if the animals are still interested, before they play another cry.
+
+35
+00:02:22,947 --> 00:02:29,356
+Six cries came from wild chimpanzees in Uganda. Six came from young bonobos in European
+
+36
+00:02:29,407 --> 00:02:35,076
+zoos. And twelve came from human babies whose parents had helped scientists record two very
+
+37
+00:02:35,127 --> 00:02:36,986
+different moments in early childhood.
+
+38
+00:02:37,765 --> 00:02:39,526
+Six babies were getting a bath at home.
+
+39
+00:02:40,210 --> 00:02:43,150
+The other six were at the doctor’s office getting vaccinated.
+
+40
+00:02:43,975 --> 00:02:49,376
+Four ponds full of crocodiles. Four kinds of cries. Which group got the strongest response?
+
+41
+00:02:50,195 --> 00:02:54,735
+You sort the cries into those four groups. And statistically, there’s no clear winner.
+
+42
+00:02:55,824 --> 00:02:58,764
+So why did some recordings get so many heads to turn?
+
+43
+00:03:00,561 --> 00:03:01,980
+Let’s go back to our two babies.
+
+44
+00:03:02,770 --> 00:03:07,259
+In my example, A, the one with the piercing voice, was the bonobo asking its
+
+45
+00:03:07,310 --> 00:03:10,930
+mother for something. B was the human baby getting the needle.
+
+46
+00:03:11,657 --> 00:03:15,706
+I built that example to trip you up. But the scientists had a way to
+
+47
+00:03:15,757 --> 00:03:18,877
+see whether the same thing happened with the real recordings.
+
+48
+00:03:19,796 --> 00:03:24,286
+An earlier study had already asked people to listen to these cries and rate how
+
+49
+00:03:24,336 --> 00:03:29,226
+distressed the babies sounded. So the team took those ratings and lined them up against
+
+50
+00:03:29,276 --> 00:03:30,456
+the crocodile results.
+
+51
+00:03:31,689 --> 00:03:35,139
+And the babies people thought sounded the most distressed, as a group,
+
+52
+00:03:35,189 --> 00:03:36,069
+were the bonobos.
+
+53
+00:03:37,383 --> 00:03:42,012
+Now, one young bonobo might cry because it’s caught up in a conflict with another
+
+54
+00:03:42,062 --> 00:03:44,383
+animal and its mother hasn’t come to help.
+
+55
+00:03:45,074 --> 00:03:48,235
+Another might be begging for something with Mum sitting right there.
+
+56
+00:03:48,883 --> 00:03:50,604
+In this collection, there were three of each.
+
+57
+00:03:51,284 --> 00:03:54,954
+What those six babies had in common was that, compared with us,
+
+58
+00:03:55,004 --> 00:03:57,064
+they had extraordinarily high voices.
+
+59
+00:03:57,867 --> 00:04:02,337
+Think about somebody you know who has a very deep voice. You can probably hear
+
+60
+00:04:02,388 --> 00:04:06,307
+it the instant they get nervous on the phone. Their voice goes up.
+
+61
+00:04:06,947 --> 00:04:09,627
+It might still be the deepest voice you’ve heard all day.
+
+62
+00:04:10,287 --> 00:04:14,076
+You know where that voice started. Take away that little piece of information,
+
+63
+00:04:14,127 --> 00:04:20,326
+and suddenly you’re comparing a stranger’s bad day with somebody else’s perfectly ordinary Tuesday.
+
+64
+00:04:21,156 --> 00:04:24,836
+The human listeners leaned heavily on pitch and how much it changed.
+
+65
+00:04:25,973 --> 00:04:31,543
+Across the ponds in Morocco, pitch alone told the researchers practically nothing about how many
+
+66
+00:04:31,593 --> 00:04:32,894
+crocodiles would turn.
+
+67
+00:04:34,721 --> 00:04:37,081
+Try something with me. Hold an “ah” for a second.
+
+68
+00:04:38,865 --> 00:04:41,586
+Now do it again, but let a little gravel into your voice.
+
+69
+00:04:43,374 --> 00:04:47,113
+You can keep almost the same note and still make two very different sounds.
+
+70
+00:04:47,930 --> 00:04:52,060
+Zoom in on that first sound and you’ll see a little shape repeating itself,
+
+71
+00:04:52,110 --> 00:04:55,979
+over and over. You could put a finger down on one peak and make a
+
+72
+00:04:56,029 --> 00:04:58,449
+pretty good guess where the next one’s going to be.
+
+73
+00:04:59,139 --> 00:05:03,748
+In a rough cry, the timing can wobble from one vibration to the next.
+
+74
+00:05:03,798 --> 00:05:05,019
+Scientists call that jitter.
+
+75
+00:05:05,721 --> 00:05:10,651
+And sometimes the pattern gets so irregular you’d have a hard time finding the repeat
+
+76
+00:05:10,701 --> 00:05:15,012
+at all. There’s a technical term for one form of that, and it sounds exactly
+
+77
+00:05:15,062 --> 00:05:18,601
+like what’s happening in the waiting room at the paediatrician’s office.
+
+78
+00:05:19,755 --> 00:05:20,795
+Deterministic chaos.
+
+79
+00:05:21,971 --> 00:05:27,800
+The researchers measured eighteen features of each cry. More crocodiles tended to respond when the
+
+80
+00:05:27,850 --> 00:05:33,820
+voice had those irregularities, a less orderly harmonic structure, and more energy in certain higher
+
+81
+00:05:33,870 --> 00:05:34,391
+frequencies.
+
+82
+00:05:35,315 --> 00:05:38,716
+That last bit sounds suspiciously like I just said pitch again.
+
+83
+00:05:39,360 --> 00:05:44,170
+So picture a singer holding one low note. Now give that voice a sharp,
+
+84
+00:05:44,220 --> 00:05:48,709
+raspy edge. The low note is still there. You’ve changed how much energy you hear
+
+85
+00:05:48,759 --> 00:05:49,279
+above it.
+
+86
+00:05:49,867 --> 00:05:53,747
+And that gives a crocodile a possible way around our bonobo problem.
+
+87
+00:05:54,814 --> 00:05:58,303
+Even if you’ve never heard this particular baby on a good day,
+
+88
+00:05:58,353 --> 00:06:01,533
+you might still hear the moment its voice starts coming apart.
+
+89
+00:06:03,411 --> 00:06:07,632
+So, did a crocodile just beat you at figuring out which baby was in pain?
+
+90
+00:06:08,394 --> 00:06:09,754
+Well, imagine I’m keeping score.
+
+91
+00:06:10,475 --> 00:06:12,795
+You tell me a cry sounds like an eight out of ten.
+
+92
+00:06:13,516 --> 00:06:14,896
+The crocodile turns its head.
+
+93
+00:06:15,946 --> 00:06:17,865
+How many points do I give the crocodile?
+
+94
+00:06:18,908 --> 00:06:23,918
+That’s the difficulty. The people gave ratings. The crocodiles gave us movement.
+
+95
+00:06:23,968 --> 00:06:28,997
+And nobody had an independent reading of exactly how miserable each baby felt.
+
+96
+00:06:29,048 --> 00:06:31,957
+If you’ve ever tried to wash shampoo out of a baby’s hair,
+
+97
+00:06:32,007 --> 00:06:35,708
+you’ll appreciate the limits of putting bath time in the mild category.
+
+98
+00:06:36,413 --> 00:06:40,603
+What we can say is that some of the clues the crocodiles responded to may
+
+99
+00:06:40,653 --> 00:06:45,213
+travel better from one species to another than the ones we tend to rely on.
+
+100
+00:06:45,833 --> 00:06:47,892
+Which brings us back to those last few inches.
+
+101
+00:06:48,617 --> 00:06:54,327
+Some animals swam in along the surface. Others slipped underwater on the way over.
+
+102
+00:06:54,377 --> 00:06:57,478
+And then there were the ones that went for the speaker with their teeth.
+
+103
+00:06:58,252 --> 00:07:04,322
+The scientists thought hunting was a likely explanation. A struggling animal that keeps announcing its
+
+104
+00:07:04,372 --> 00:07:07,052
+location makes a pretty good lead for a predator.
+
+105
+00:07:07,904 --> 00:07:12,345
+But there’s somebody else who needs to find a small, vulnerable animal by sound.
+
+106
+00:07:13,427 --> 00:07:17,817
+And in a Nile crocodile’s life, the first time that happens, the baby is still
+
+107
+00:07:17,867 --> 00:07:18,887
+inside an egg.
+
+108
+00:07:20,701 --> 00:07:25,382
+Just before a Nile crocodile hatches, it starts calling from inside the shell.
+
+109
+00:07:26,047 --> 00:07:31,796
+There are other eggs buried beside it. And in an experiment published in 2008,
+
+110
+00:07:31,846 --> 00:07:35,607
+researchers played those little calls to eggs that were nearly ready to hatch.
+
+111
+00:07:36,788 --> 00:07:38,127
+Some of the babies called back.
+
+112
+00:07:39,173 --> 00:07:44,334
+Imagine standing over a patch of dirt and hearing a conversation coming from underneath it.
+
+113
+00:07:44,925 --> 00:07:49,274
+Now imagine you’re the mother. Your babies are down there. At some point you’re going
+
+114
+00:07:49,324 --> 00:07:52,024
+to have to open up that nest. How do you know when?
+
+115
+00:07:53,134 --> 00:07:55,175
+Here’s where the second loudspeaker comes in.
+
+116
+00:07:56,182 --> 00:08:01,851
+At the zoo where the scientists worked, staff routinely took the eggs away for incubation.
+
+117
+00:08:01,901 --> 00:08:04,122
+The females kept guarding the empty nests.
+
+118
+00:08:04,940 --> 00:08:10,211
+So the researchers hid a speaker underground near an empty nest. They could play ordinary
+
+119
+00:08:10,261 --> 00:08:14,230
+noise through it. Or they could make it sound as though a clutch of little
+
+120
+00:08:14,281 --> 00:08:16,321
+crocodiles was getting ready to hatch.
+
+121
+00:08:16,880 --> 00:08:17,980
+Ten mothers took part.
+
+122
+00:08:19,141 --> 00:08:22,021
+When they heard the recorded calls, eight of them started digging.
+
+123
+00:08:23,127 --> 00:08:28,978
+And years later, researchers tried changing how often the calls came. In that experiment,
+
+124
+00:08:29,028 --> 00:08:32,447
+the mothers only dug when the calls were coming almost continuously.
+
+125
+00:08:33,486 --> 00:08:38,137
+One possible explanation is that a mother waits until a whole lot of her babies
+
+126
+00:08:38,187 --> 00:08:39,626
+are ready to come out together.
+
+127
+00:08:41,508 --> 00:08:47,118
+Now come back to Morocco. Same crocodile. Same few inches of water between its nose
+
+128
+00:08:47,168 --> 00:08:47,868
+and the speaker.
+
+129
+00:08:48,667 --> 00:08:52,326
+It’s tempting to look at the ones that stopped and decide those were the mothers.
+
+130
+00:08:53,136 --> 00:08:58,287
+We can’t do that. The researchers had males and females together in those ponds.
+
+131
+00:08:58,336 --> 00:09:02,927
+Even a crocodile that was just curious could earn a tick on the tally sheet.
+
+132
+00:09:02,976 --> 00:09:06,496
+And the calls coming from those eggs were a different signal altogether.
+
+133
+00:09:07,315 --> 00:09:09,534
+But look at what the two experiments let us see.
+
+134
+00:09:10,163 --> 00:09:14,014
+At the empty nest, we got to watch what happened after the mother found the
+
+135
+00:09:14,063 --> 00:09:17,063
+sound. She put her feet in the dirt and started digging.
+
+136
+00:09:17,919 --> 00:09:22,330
+At the pond, for the crocodiles that stopped, that’s exactly the part of the story
+
+137
+00:09:22,379 --> 00:09:23,019
+we’re missing.
+
+138
+00:09:23,777 --> 00:09:27,706
+A baby has very few ways to get help. One of the best is to
+
+139
+00:09:27,756 --> 00:09:31,547
+keep making a sound that tells somebody how badly it needs them,
+
+140
+00:09:31,596 --> 00:09:33,297
+and exactly where to find it.
+
+141
+00:09:34,269 --> 00:09:36,590
+The trouble is, a cry can’t choose who hears it.
