@@ -1,28 +1,17 @@
-# Why Crocodiles Swim Toward Crying Babies: treatment
+# Treatment: Why Crocodiles Swim Toward Crying Babies
 
-**Runtime:** 9:41 at 30 fps, 3840×2160. **Look:** explainer-video `globaldata-3d-scale` (Dark Studio 3D Scale Arena), adapted for a Depth Theory–style hook.
+**Look:** epichistory-3d-campaign. Painted dusk worlds instead of diagrams. Every sky is a per-pixel cloud plate lit by a low sun. The pond water mirrors that sky and breaks it into ripple bands. The crocodile is a painted cel with generated scale skin, cool shadow planes and a hot rim light from the sunset. Where it sits in the water, its submerged half is repainted with the water itself, and a rippled reflection hangs below. Text stays small: ivory italic serif captions with a soft shadow, a spaced-capitals label in the corner, and film grain and vignette on every frame.
 
-## The look
-- **Studio beats** use the Global Data stage: a pure black backdrop, a grey floor with a soft mirror and contact shadows, and a warm key light high left with a cool fill. Lit 3D subjects stand on the floor: the loudspeakers A and B, 24 cry speakers in rows, cry waveforms as lit tubes, 18 feature columns, a spectrum, the 30-second clock, the nest cross-section and the egg. Labels are unboxed, with three lines (name / kind / figure).
-- **Pond beats** carry the Depth Theory mood: a black reflective pond under a dusk sky, Nile crocodiles with only eyes, skull and back above the water, and sound shown as expanding shells. One underwater beat uses a blue void with drifting particles and light shafts.
-- **Type:** one big white monument word per beat, with a red accent word (LOUDSPEAKER, BURIED, HUNTING?, ONE IS A BONOBO, DETERMINISTIC CHAOS, 8 DUG). Small tags mark reconstructions and illustrations.
-- **Framing:** low, close and always moving. Wide shots appear only as brief reveals.
+**Hook (0:00–0:56):** the film opens low over the water at dusk, close on a crocodile's eye, with only backs and eyes breaking the surface. A cry rings out across the pond. The croc swims, stops, and a loudspeaker is revealed inches from its nose. Some crocodiles bite it and the frame shakes; the open jaws ask "Hunting the baby?" and the calm eye answers "Or coming to save it?". The camera then sinks through the bank into the earth to find the buried second speaker, and the opening ends on a macro of the eye.
 
-## The hook (0:00–0:55)
-The cold open was rebuilt to work the way Depth Theory openings do: a second-person scene, a sensory trigger, a reveal, an open question, then a promise.
-1. Eyes on black water. Nothing moves. A quiet cry.
-2. One crocodile swims for the sound, close enough to bite, and stops.
-3. Reveal: a loudspeaker, inches from its nose.
-4. Some bit it, others just hung there: "Hunting? Or coming to save it?"
-5. Cut to the nest cross-section: a second loudspeaker, buried.
-6. Promise: "A crocodile may be listening for something in that cry that you're not."
-7. Straight into the listening test.
+**Listening test:** a dimmed painted dusk stage carries the cries as luminous ivory paint strokes, the same paint the style uses for routes. A is high and thin. B is lower and breaks halfway. Each stroke draws while its sound plays, and the frame keeps no score.
 
-Lines from SEQ 01 onwards are the script verbatim.
+**The study:** a painted Natural Earth chart of Morocco pushes in to Agadir. CrocoParc appears as an overhead painted elevation chart: four ponds, crocodile marks and speakers. The 24 cries are the style's triangular campaign counters, grouped by source. Any chart shown without real data carries the label "Illustrative, not data".
 
-## Honesty rules applied
-- Every pond and nest scene is tagged ILLUSTRATED RECONSTRUCTION, ILLUSTRATION or SEPARATE EXPERIMENT · 2008 / 2025.
-- The A/B pairing is tagged as a hypothetical pairing for illustration and is never scored.
-- The rating columns are tagged ILLUSTRATIVE · NO SCALE and have no axis. The pitch lanes are tagged one dot per cry.
-- The only statistic shown is from the paper (p = 0.173). The counts shown (24 cries; 6/6/6/6; 10 mothers, 8 dug) come from the cited studies.
-- No real infant audio is used. Cries and vowels are synthesized formant voices, labelled SOUND ILLUSTRATION.
+**Voice and chaos:** clean versus gravelly "ah" strokes, a zoom into the repeating shape with period markers, then jitter, then deterministic chaos.
+
+**The nest (2008):** a soil cutaway with strata and roots, a chamber of candled eggs and calls rising through the dirt. The mother sits on the mound above, the buried speaker plays noise and then calls, and she digs as dirt sprays.
+
+**Ending:** the split frame of pond and nest. The film returns to the crocodile at the speaker. The last line plays over pond ambience, the final frame holds 2 s, then it cuts to black.
+
+**Labels:** "Illustrated reconstruction" on every reconstruction, "Sound illustration" on the A/B and voice demos, and "Separate experiment • 2008" on the nest section. The answer stays hidden until the reveal at 3:02. No live infant appears.
